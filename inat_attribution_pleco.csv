@@ -1,0 +1,875 @@
+class,taxon,file,license,attribution,observation
+pleco,Ancistrus,pleco/Ancistrus_302626055.jpg,cc-by,"(c) Conrado Pável de Oliveira, some rights reserved (CC BY)",https://www.inaturalist.org/observations/174572068
+pleco,Ancistrus,pleco/Ancistrus_518492978.jpg,cc-by-nc,"(c) Nick Volpe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/288323757
+pleco,Ancistrus,pleco/Ancistrus_626884839.jpg,cc-by-nc,"(c) Nick Volpe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/344090937
+pleco,Ancistrus,pleco/Ancistrus_536163536.jpg,cc-by-nc,"(c) Marceau Coppée, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/297701793
+pleco,Ancistrus,pleco/Ancistrus_498271398.jpg,cc-by-nc,"(c) Nick Volpe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/277498083
+pleco,Ancistrus,pleco/Ancistrus_323177777.jpg,cc-by-nc,"(c) nachobarragan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/185082001
+pleco,Ancistrus,pleco/Ancistrus_67668655.jpg,cc-by-nc,"(c) Hubert Szczygieł, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/42617181
+pleco,Ancistrus,pleco/Ancistrus_288700941.jpg,cc-by-nc,"(c) nachobarragan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/166703470
+pleco,Ancistrus,pleco/Ancistrus_688526107.jpg,cc-by-nc,"(c) Nick Volpe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/376568468
+pleco,Ancistrus,pleco/Ancistrus_596827410.jpg,cc-by-nc,"(c) Joshua Stuart Rose, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/59096464
+pleco,Ancistrus,pleco/Ancistrus_613506864.jpg,cc-by-nc,"(c) nachobarragan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/337479961
+pleco,Ancistrus,pleco/Ancistrus_346430865.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/196792498
+pleco,Ancistrus,pleco/Ancistrus_59536633.jpg,cc-by-sa,"(c) Rafael Silva, some rights reserved (CC BY-SA)",https://www.inaturalist.org/observations/37544138
+pleco,Ancistrus,pleco/Ancistrus_239170541.jpg,cc-by-nc,"(c) Facundo Varela Barros, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/139796267
+pleco,Ancistrus,pleco/Ancistrus_484483423.jpg,cc-by-nc,"(c) Nick Volpe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/269452914
+pleco,Ancistrus,pleco/Ancistrus_471209888.jpg,cc-by,"(c) Douglas Lopes, some rights reserved (CC BY)",https://www.inaturalist.org/observations/262285078
+pleco,Ancistrus,pleco/Ancistrus_467226560.jpg,cc-by,"(c) Zakqary Roy, some rights reserved (CC BY)",https://www.inaturalist.org/observations/260198810
+pleco,Ancistrus,pleco/Ancistrus_18551538.jpg,cc-by,"(c) Michael Bakker Paiva, some rights reserved (CC BY)",https://www.inaturalist.org/observations/12795603
+pleco,Ancistrus,pleco/Ancistrus_579098634.jpg,cc-by-nc,"(c) Dan On Earth, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/320317154
+pleco,Ancistrus,pleco/Ancistrus_293456487.jpg,cc-by-nc,"(c) Guille Ivan Spajic, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/169281207
+pleco,Ancistrus,pleco/Ancistrus_239173494.jpg,cc-by-nc,"(c) Facundo Varela Barros, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/139796283
+pleco,Ancistrus,pleco/Ancistrus_356386868.jpg,cc-by-nc,"(c) inzaenity, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/201850788
+pleco,Ancistrus,pleco/Ancistrus_298241093.jpg,cc-by-nc,"(c) thepaledruid, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/171847292
+pleco,Ancistrus,pleco/Ancistrus_149498585.jpg,cc-by,"(c) fern Wildtruth, some rights reserved (CC BY)",https://www.inaturalist.org/observations/90439620
+pleco,Ancistrus,pleco/Ancistrus_616444528.jpg,cc-by-nc,"(c) bladen02, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/338925608
+pleco,Ancistrus,pleco/Ancistrus_34115919.jpg,cc-by-nc,"(c) Chris L, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/22009175
+pleco,Ancistrus,pleco/Ancistrus_264582170.jpg,cc-by-nc,"(c) inzaenity, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/153206150
+pleco,Ancistrus,pleco/Ancistrus_584371307.jpg,cc-by,"(c) Donald Davesne, some rights reserved (CC BY)",https://www.inaturalist.org/observations/322987009
+pleco,Ancistrus,pleco/Ancistrus_93506895.jpg,cc-by-nc,"(c) Daniel, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/58562558
+pleco,Ancistrus,pleco/Ancistrus_622250014.jpg,cc-by-nc,"(c) miguesmart, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/341772994
+pleco,Ancistrus,pleco/Ancistrus_621776524.jpg,cc-by-nc,"(c) EmhartVuletich, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/341565634
+pleco,Ancistrus,pleco/Ancistrus_27748876.jpg,cc-by-nc,"(c) Guille Ivan Spajic, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/18152424
+pleco,Ancistrus,pleco/Ancistrus_695377615.jpg,cc-by-nc,"(c) Nick Volpe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/380112390
+pleco,Ancistrus,pleco/Ancistrus_85857585.jpg,cc-by-nc,"(c) colinmorita, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/53972711
+pleco,Ancistrus,pleco/Ancistrus_359315056.jpg,cc-by-nc,"(c) EmhartVuletich, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/203374263
+pleco,Ancistrus,pleco/Ancistrus_511231593.jpg,cc-by-nc,"(c) Amy Deacon, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/284462248
+pleco,Ancistrus,pleco/Ancistrus_243736385.jpg,cc-by-nc,"(c) nachobarragan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/142188587
+pleco,Ancistrus,pleco/Ancistrus_467034346.jpg,cc-by-nc,"(c) ktorg, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/260101772
+pleco,Ancistrus,pleco/Ancistrus_188742698.jpg,cc-by-nc,"(c) Thais H, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/111779552
+pleco,Ancistrus,pleco/Ancistrus_634832718.jpg,cc-by,"(c) zebedeugalinha, some rights reserved (CC BY)",https://www.inaturalist.org/observations/348116193
+pleco,Ancistrus,pleco/Ancistrus_659639069.jpg,cc-by-nc,"(c) Douglas Ribeiro, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/361446486
+pleco,Ancistrus,pleco/Ancistrus_566734515.jpg,cc-by,"(c) Donald Davesne, some rights reserved (CC BY)",https://www.inaturalist.org/observations/313813204
+pleco,Ancistrus,pleco/Ancistrus_201188162.jpg,cc-by-nc,"(c) Petzenbär, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/119036828
+pleco,Ancistrus,pleco/Ancistrus_40772506.jpg,cc-by-nc,"(c) bluebugs, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/26267435
+pleco,Ancistrus,pleco/Ancistrus_304139471.jpg,cc-by-nc,"(c) Sarah Siefken, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/175026393
+pleco,Ancistrus,pleco/Ancistrus_695377618.jpg,cc-by-nc,"(c) Nick Volpe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/380112389
+pleco,Ancistrus,pleco/Ancistrus_110905891.jpg,cc-by-nc,"(c) René Ruíz Díaz, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/68486410
+pleco,Ancistrus,pleco/Ancistrus_750669317.jpg,cc-by-nc,"(c) sophfrad, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/408378769
+pleco,Ancistrus,pleco/Ancistrus_704986428.jpg,cc-by-nc,"(c) Grace Parra, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/385094288
+pleco,Ancistrus,pleco/Ancistrus_418184468.jpg,cc-by-nc,"(c) Carlos Mosquera, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/235166841
+pleco,Ancistrus,pleco/Ancistrus_621776562.jpg,cc-by-nc,"(c) EmhartVuletich, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/341565639
+pleco,Ancistrus,pleco/Ancistrus_528498990.jpg,cc-by-nc,"(c) Omar Vela Wheen, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/293649998
+pleco,Ancistrus,pleco/Ancistrus_627874511.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/344588575
+pleco,Ancistrus,pleco/Ancistrus_628813718.jpg,cc-by-nc,"(c) caioamce, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/342957499
+pleco,Ancistrus,pleco/Ancistrus_694407510.jpg,cc-by-nc,"(c) Valentina Eggler, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/347785150
+pleco,Ancistrus,pleco/Ancistrus_517079814.jpg,cc-by-nc,"(c) game 5464, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/287569640
+pleco,Ancistrus,pleco/Ancistrus_287924509.jpg,cc-by-nc,"(c) zweiamittelschuletoblach, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/166277766
+pleco,Ancistrus,pleco/Ancistrus_41361508.jpg,cc-by-nc,"(c) Nick Belliveau, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/26629826
+pleco,Ancistrus,pleco/Ancistrus_189541238.jpg,cc-by-nc,"(c) nachobarragan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/112223489
+pleco,Ancistrus,pleco/Ancistrus_190202347.jpg,cc-by-nc,"(c) The_cool_moth, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/112603704
+pleco,Ancistrus,pleco/Ancistrus_498000308.jpg,cc-by-nc,"(c) emmagttl, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/277342432
+pleco,Ancistrus,pleco/Ancistrus_494258214.jpg,cc-by-nc,"(c) Vincent Rufray, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/275025301
+pleco,Ancistrus,pleco/Ancistrus_556336079.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/308368868
+pleco,Ancistrus,pleco/Ancistrus_552806131.jpg,cc-by-nc,"(c) mareikel, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/306534416
+pleco,Ancistrus,pleco/Ancistrus_551874077.jpg,cc-by-nc,"(c) Birgit, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/306048719
+pleco,Ancistrus,pleco/Ancistrus_686270279.jpg,cc-by-nc,"(c) Adam Ardian Rahman, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/375399689
+pleco,Ancistrus,pleco/Ancistrus_626741525.jpg,cc-by-nc,"(c) Hubert Szczygieł, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/344009252
+pleco,Ancistrus,pleco/Ancistrus_352170058.jpg,cc-by-nc,"(c) Hubert Szczygieł, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/199681454
+pleco,Ancistrus,pleco/Ancistrus_151010409.jpg,cc-by-nc,"(c) Gabriel Leite, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/91308777
+pleco,Ancistrus,pleco/Ancistrus_474667667.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/264165096
+pleco,Ancistrus,pleco/Ancistrus_522799640.jpg,cc-by-nc,"(c) Josh Putnam, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/290604520
+pleco,Ancistrus,pleco/Ancistrus_584633578.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/323122860
+pleco,Ancistrus,pleco/Ancistrus_721257208.jpg,cc-by-nc,"(c) Sadie Hickey, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/393494750
+pleco,Ancistrus,pleco/Ancistrus_576720737.jpg,cc-by-nc,"(c) Carlos Zambrano, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/319064598
+pleco,Ancistrus,pleco/Ancistrus_692088501.jpg,cc-by-nc,"(c) Thomas Menut, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/378408665
+pleco,Ancistrus,pleco/Ancistrus_439468076.jpg,cc-by-nc,"(c) Alistair Smith, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/246200241
+pleco,Ancistrus,pleco/Ancistrus_338699526.jpg,cc-by-nc,"(c) rjmendez, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/192879537
+pleco,Ancistrus,pleco/Ancistrus_729599195.jpg,cc-by-nc,"(c) j_bladow, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/397773241
+pleco,Ancistrus,pleco/Ancistrus_659321579.jpg,cc-by-nc,"(c) Rê, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/361280650
+pleco,Ancistrus,pleco/Ancistrus_737099291.jpg,cc-by-nc,"(c) Caleb Gardner, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/401587432
+pleco,Ancistrus,pleco/Ancistrus_620092419.jpg,cc-by-nc,"(c) flari0n, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/340718749
+pleco,Ancistrus,pleco/Ancistrus_141760695.jpg,cc-by-nc,"(c) Константин, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/86089046
+pleco,Ancistrus,pleco/Ancistrus_145873138.jpg,cc-by-nc,"(c) jnsmurray, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/88414909
+pleco,Ancistrus,pleco/Ancistrus_10161547.jpg,cc-by,"(c) Michael Bakker Paiva, some rights reserved (CC BY)",https://www.inaturalist.org/observations/7742162
+pleco,Ancistrus,pleco/Ancistrus_240199968.jpg,cc-by-nc-sa,"(c) Colin Meurk, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/140329619
+pleco,Ancistrus,pleco/Ancistrus_602438036.jpg,cc-by,"(c) Richard Littauer, some rights reserved (CC BY)",https://www.inaturalist.org/observations/332012666
+pleco,Ancistrus,pleco/Ancistrus_546430974.jpg,cc-by-nc,"(c) inzaenity, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/303180508
+pleco,Ancistrus,pleco/Ancistrus_208302151.jpg,cc-by-nc,"(c) beejudy, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/122990236
+pleco,Ancistrus,pleco/Ancistrus_201470017.jpg,cc-by-nc,"(c) barscalin, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/119193480
+pleco,Ancistrus,pleco/Ancistrus_394844414.jpg,cc-by-nc,"(c) Will Chamblee, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/222876744
+pleco,Ancistrus,pleco/Ancistrus_500499157.jpg,cc-by-nc,"(c) ryannblenn, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/278732221
+pleco,Ancistrus,pleco/Ancistrus_13153687.jpg,cc-by-nc-sa,"(c) Rich Hoyer, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/9633539
+pleco,Ancistrus,pleco/Ancistrus_492600525.jpg,cc-by-nc,"(c) inzaenity, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/273959423
+pleco,Ancistrus,pleco/Ancistrus_317658522.jpg,cc-by-nc,"(c) Karol Łanocha, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/182214933
+pleco,Ancistrus,pleco/Ancistrus_309044866.jpg,cc-by-nc,"(c) Gabriela Piovesan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/177670546
+pleco,Ancistrus,pleco/Ancistrus_336201060.jpg,cc-by-nc,"(c) teacherbarbie, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/191619540
+pleco,Ancistrus,pleco/Ancistrus_347804910.jpg,cc-by-nc,"(c) nachobarragan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/197468610
+pleco,Ancistrus,pleco/Ancistrus_36233633.jpg,cc-by-nc,"(c) miguel_urgiles, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/23395558
+pleco,Ancistrus,pleco/Ancistrus_177876355.jpg,cc-by-nc,"(c) Douglas Alencar Gass, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/105943095
+pleco,Ancistrus,pleco/Ancistrus_56602785.jpg,cc-by-nc,"(c) alexli, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/35861125
+pleco,Ancistrus,pleco/Ancistrus_31863065.jpg,cc-by-nc,"(c) looi, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/20659867
+pleco,Ancistrus,pleco/Ancistrus_336201060.jpg,cc-by-nc,"(c) teacherbarbie, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/191619540
+pleco,Ancistrus,pleco/Ancistrus_459934564.jpg,cc-by-nc,"(c) leo12e_72, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/256513213
+pleco,Ancistrus,pleco/Ancistrus_549705534.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/304904211
+pleco,Ancistrus,pleco/Ancistrus_683790033.jpg,cc-by-nc,"(c) Clara, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/374124721
+pleco,Ancistrus,pleco/Ancistrus_545146593.jpg,cc-by,"(c) Matt Berger, some rights reserved (CC BY)",https://www.inaturalist.org/observations/302488825
+pleco,Ancistrus,pleco/Ancistrus_595804885.jpg,cc-by,"(c) Guillaume Delaitre, some rights reserved (CC BY)",https://www.inaturalist.org/observations/328759604
+pleco,Ancistrus,pleco/Ancistrus_604638601.jpg,cc-by-nc,"(c) Liam Pentangelo, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/333084104
+pleco,Ancistrus,pleco/Ancistrus_425191319.jpg,cc-by-nc,"(c) albaarn, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/238795552
+pleco,Ancistrus,pleco/Ancistrus_620092419.jpg,cc-by-nc,"(c) flari0n, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/340718749
+pleco,Ancistrus,pleco/Ancistrus_309044866.jpg,cc-by-nc,"(c) Gabriela Piovesan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/177670546
+pleco,Ancistrus,pleco/Ancistrus_317658522.jpg,cc-by-nc,"(c) Karol Łanocha, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/182214933
+pleco,Ancistrus,pleco/Ancistrus_394844414.jpg,cc-by-nc,"(c) Will Chamblee, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/222876744
+pleco,Ancistrus,pleco/Ancistrus_500499157.jpg,cc-by-nc,"(c) ryannblenn, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/278732221
+pleco,Ancistrus,pleco/Ancistrus_143909518.jpg,cc-by-nc,"(c) taisiavoronova, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/87300101
+pleco,Ancistrus,pleco/Ancistrus_9710057.jpg,cc-by-nc,"(c) Andy Jones, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/7463051
+pleco,Ancistrus,pleco/Ancistrus_231326735.jpg,cc-by-nc-sa,"(c) Alberto Mejia-Paniagua, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/135582910
+pleco,Ancistrus,pleco/Ancistrus_396232820.jpg,cc-by-nc,"(c) Luana Rickli, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/223612703
+pleco,Ancistrus,pleco/Ancistrus_549705607.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/304904242
+pleco,Ancistrus,pleco/Ancistrus_519436762.jpg,cc-by,"(c) Philip Schaffer, some rights reserved (CC BY)",https://www.inaturalist.org/observations/288833335
+pleco,Ancistrus,pleco/Ancistrus_556335415.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/308368507
+pleco,Ancistrus,pleco/Ancistrus_168849859.jpg,cc-by-nc,"(c) Christian and Kieran, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/101128404
+pleco,Ancistrus,pleco/Ancistrus_594979050.jpg,cc-by-nc,"(c) Davis Peltier, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/328353177
+pleco,Ancistrus,pleco/Ancistrus_476935154.jpg,cc-by-nc,"(c) Daniel Percy, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/265514770
+pleco,Ancistrus,pleco/Ancistrus_64671648.jpg,cc-by-nc,"(c) reenamanohar7, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/40796055
+pleco,Ancistrus,pleco/Ancistrus_93035199.jpg,cc-by-nc,"(c) chillchichi13, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/58283180
+pleco,Ancistrus,pleco/Ancistrus_486065772.jpg,cc-by-nc,"(c) Hubert Szczygieł, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/270288909
+pleco,Ancistrus,pleco/Ancistrus_394674332.jpg,cc-by-nc,"(c) rdelph, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/222783820
+pleco,Ancistrus,pleco/Ancistrus_127497061.jpg,cc-by-nc,"(c) liza_01, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/77938868
+pleco,Ancistrus,pleco/Ancistrus_123161291.jpg,cc-by-nc,"(c) siljee, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/75293699
+pleco,Ancistrus,pleco/Ancistrus_713154825.jpg,cc-by-nc,"(c) jdaimio, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/367031851
+pleco,Ancistrus,pleco/Ancistrus_638619977.jpg,cc-by-nc,"(c) Mario Aliana Pedrosa, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/350041620
+pleco,Ancistrus,pleco/Ancistrus_622256784.jpg,cc-by-nc,"(c) mpawlowicz, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/341775994
+pleco,Ancistrus,pleco/Ancistrus_474667598.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/264165085
+pleco,Ancistrus,pleco/Ancistrus_367830092.jpg,cc-by-nc,"(c) armbrjw, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/207920692
+pleco,Ancistrus,pleco/Ancistrus_505501786.jpg,cc-by-nc,"(c) mollyevh, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/281405167
+pleco,Ancistrus,pleco/Ancistrus_601327049.jpg,cc-by,"(c) Diogo Luiz, some rights reserved (CC BY)",https://www.inaturalist.org/observations/331471738
+pleco,Ancistrus,pleco/Ancistrus_447030113.jpg,cc-by-nc,"(c) jo22nfrog, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/250008801
+pleco,Ancistrus,pleco/Ancistrus_463842259.jpg,cc-by-nc,"(c) juliaphillips, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/258516405
+pleco,Ancistrus,pleco/Ancistrus_416349967.jpg,cc-by-nc,"(c) dunkleosteusprime, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/234222349
+pleco,Ancistrus,pleco/Ancistrus_336773128.jpg,cc-by-nc,"(c) rjmendez, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/191904962
+pleco,Ancistrus,pleco/Ancistrus_434934431.jpg,cc-by,"(c) Daniel Schelesky, some rights reserved (CC BY)",https://www.inaturalist.org/observations/243878302
+pleco,Ancistrus,pleco/Ancistrus_130538915.jpg,cc-by,"(c) plingus22, some rights reserved (CC BY)",https://www.inaturalist.org/observations/79686263
+pleco,Ancistrus,pleco/Ancistrus_744219356.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/405197335
+pleco,Ancistrus,pleco/Ancistrus_749009599.jpg,cc-by-nc,"(c) Thomas Menut, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/407572890
+pleco,Ancistrus,pleco/Ancistrus_506253345.jpg,cc-by-nc,"(c) antonix83, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/281805672
+pleco,Ancistrus,pleco/Ancistrus_317146474.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/181949493
+pleco,Ancistrus,pleco/Ancistrus_317658284.jpg,cc-by-nc,"(c) Karol Łanocha, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/182214835
+pleco,Ancistrus,pleco/Ancistrus_324293191.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/185665760
+pleco,Ancistrus,pleco/Ancistrus_288998527.jpg,cc-by-nc,"(c) lizka_sss, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/166868504
+pleco,Ancistrus,pleco/Ancistrus_369218126.jpg,cc-by-nc,"(c) Benjamin Wright, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/208663891
+pleco,Ancistrus,pleco/Ancistrus_574997709.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/318165473
+pleco,Ancistrus,pleco/Ancistrus_469924165.jpg,cc-by-nc,"(c) pampelun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/261558114
+pleco,Ancistrus,pleco/Ancistrus_463635099.jpg,cc-by-nc,"(c) Leonardo Román, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/258416771
+pleco,Ancistrus,pleco/Ancistrus_111461276.jpg,cc-by-nc,"(c) Andrey Sarmiento, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/68783670
+pleco,Ancistrus,pleco/Ancistrus_638500105.jpg,cc-by-nc,"(c) Sally Chingaipe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/349978286
+pleco,Ancistrus,pleco/Ancistrus_519437240.jpg,cc-by,"(c) Philip Schaffer, some rights reserved (CC BY)",https://www.inaturalist.org/observations/288833359
+pleco,Ancistrus,pleco/Ancistrus_520926084.jpg,cc-by-nc,"(c) mpaulapineda, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/289618851
+pleco,Ancistrus,pleco/Ancistrus_525499039.jpg,cc-by-nc,"(c) leon_loeppert, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/292037380
+pleco,Ancistrus,pleco/Ancistrus_551057865.jpg,cc-by-nc,"(c) sparrowsinn, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/305619365
+pleco,Ancistrus,pleco/Ancistrus_547203093.jpg,cc-by-nc,"(c) martinlau1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/303588180
+pleco,Ancistrus,pleco/Ancistrus_577278933.jpg,cc-by-nc,"(c) Davis Peltier, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/319357619
+pleco,Ancistrus,pleco/Ancistrus_690511197.jpg,cc-by-nc,"(c) teacherpatriciac, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/377592475
+pleco,Ancistrus,pleco/Ancistrus_336419690.jpg,cc-by-nc,"(c) pinar_leila, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/191728344
+pleco,Ancistrus,pleco/Ancistrus_305113728.jpg,cc-by-nc,"(c) greyhouund, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/175558714
+pleco,Ancistrus,pleco/Ancistrus_279150295.jpg,cc-by-nc,"(c) inzaenity, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/161494884
+pleco,Ancistrus,pleco/Ancistrus_529542943.jpg,cc-by-nc,"(c) Diego Naranjo-Cruz, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/294208463
+pleco,Ancistrus,pleco/Ancistrus_655346712.jpg,cc-by-nc,"(c) leo07, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/359201825
+pleco,Ancistrus,pleco/Ancistrus_184053444.jpg,cc-by-nc-sa,"(c) Nuno Veríssimo P., some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/109226754
+pleco,Ancistrus,pleco/Ancistrus_61991503.jpg,cc-by-nc,"(c) AJ Goodin, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/39068301
+pleco,Ancistrus,pleco/Ancistrus_717006811.jpg,cc-by,"(c) 🪶🐾☘️Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY)",https://www.inaturalist.org/observations/391312384
+pleco,Ancistrus,pleco/Ancistrus_51693805.jpg,cc-by,"(c) Julien Lepage, some rights reserved (CC BY)",https://www.inaturalist.org/observations/32935941
+pleco,Ancistrus,pleco/Ancistrus_581388004.jpg,cc-by,"(c) Richard Littauer, some rights reserved (CC BY)",https://www.inaturalist.org/observations/321470820
+pleco,Ancistrus,pleco/Ancistrus_206136554.jpg,cc-by-nc,"(c) xiglesias, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/121791178
+pleco,Ancistrus,pleco/Ancistrus_2699629.jpg,cc-by-nc,"(c) Pedro Ivo, some rights reserved (CC BY-NC)",http://www.inaturalist.org/observations/2424232
+pleco,Ancistrus,pleco/Ancistrus_254052969.jpg,cc-by-nc,"(c) Daniel Hermann, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/147622959
+pleco,Ancistrus,pleco/Ancistrus_256990698.jpg,cc-by-nc,"(c) aemoquet, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/149163695
+pleco,Ancistrus,pleco/Ancistrus_327224041.jpg,cc-by-nc,"(c) evaverdieva, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/187149839
+pleco,Ancistrus,pleco/Ancistrus_584633566.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/323122858
+pleco,Ancistrus,pleco/Ancistrus_580994185.jpg,cc-by-nc,"(c) Gabriel Broering Rohden, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/321270335
+pleco,Ancistrus,pleco/Ancistrus_599728576.jpg,cc-by-nc,"(c) Julian, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/330693543
+pleco,Ancistrus,pleco/Ancistrus_32332966.jpg,cc-by,"(c) Brian Gratwicke, some rights reserved (CC BY)",https://www.inaturalist.org/observations/20944926
+pleco,Ancistrus,pleco/Ancistrus_594221919.jpg,cc-by-nc,"(c) johanna orozco, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/327969648
+pleco,Ancistrus,pleco/Ancistrus_380518204.jpg,cc-by-nc,"(c) Bruno R. Möller, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/215239455
+pleco,Ancistrus,pleco/Ancistrus_455746985.jpg,cc-by-nc,"(c) giraffeman, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/254437179
+pleco,Ancistrus,pleco/Ancistrus_439333503.jpg,cc-by-nc,"(c) Alistair Smith, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/246128746
+pleco,Ancistrus,pleco/Ancistrus_486785959.jpg,cc-by-nc,"(c) София Мастна, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/270661597
+pleco,Ancistrus,pleco/Ancistrus_486979239.jpg,cc-by-sa,"(c) Alec Gosewehr, some rights reserved (CC BY-SA)",https://www.inaturalist.org/observations/270762389
+pleco,Ancistrus,pleco/Ancistrus_465321901.jpg,cc-by,"(c) Patrick Hacker, some rights reserved (CC BY)",https://www.inaturalist.org/observations/259242084
+pleco,Ancistrus,pleco/Ancistrus_667182858.jpg,cc-by-nc,"(c) Ada Feineman, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/365426660
+pleco,Ancistrus,pleco/Ancistrus_389112115.jpg,cc-by-nc,"(c) pampelun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/219816019
+pleco,Ancistrus,pleco/Ancistrus_566735098.jpg,cc-by,"(c) Donald Davesne, some rights reserved (CC BY)",https://www.inaturalist.org/observations/313813214
+pleco,Ancistrus,pleco/Ancistrus_618656063.jpg,cc-by-nc,"(c) saha_159357, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/340012408
+pleco,Ancistrus,pleco/Ancistrus_623318370.jpg,cc-by-nc,"(c) Val Hahn (He/Him), some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/342300673
+pleco,Ancistrus,pleco/Ancistrus_468731179.jpg,cc-by-nc,"(c) embrenhar, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/260956292
+pleco,Ancistrus,pleco/Ancistrus_474940865.jpg,cc-by-nc,"(c) Curtis Hart, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/264494969
+pleco,Ancistrus,pleco/Ancistrus_484105101.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/269256633
+pleco,Ancistrus,pleco/Ancistrus_485072055.jpg,cc-by-nc,"(c) Chan Jovi, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/269760218
+pleco,Ancistrus,pleco/Ancistrus_166042013.jpg,cc-by-nc,"(c) mariajosepaezp, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/99586093
+pleco,Ancistrus,pleco/Ancistrus_667475651.jpg,cc-by-nc,"(c) Amy Deacon, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/365597395
+pleco,Ancistrus,pleco/Ancistrus_594979185.jpg,cc-by-nc,"(c) Davis Peltier, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/328353255
+pleco,Ancistrus,pleco/Ancistrus_711010519.jpg,cc-by-nc,"(c) poohbear8, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/388229284
+pleco,Ancistrus,pleco/Ancistrus_106329857.jpg,cc-by-nc,"(c) angelise_garcia, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/66013938
+pleco,Ancistrus,pleco/Ancistrus_64694808.jpg,cc-by,"(c) Leonardo Bergamini, some rights reserved (CC BY)",https://www.inaturalist.org/observations/40809864
+pleco,Ancistrus,pleco/Ancistrus_726126668.jpg,cc-by-nc,"(c) Bill S, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/395979705
+pleco,Ancistrus,pleco/Ancistrus_281801098.jpg,cc-by-nc,"(c) Pedro Ferreira Bisneto, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/162956622
+pleco,Ancistrus,pleco/Ancistrus_708278961.jpg,cc-by-nc,"(c) zoss, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/386802234
+pleco,Ancistrus,pleco/Ancistrus_617629708.jpg,cc-by-nc,"(c) Avie's Nature Pics, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/339508350
+pleco,Ancistrus,pleco/Ancistrus_551060051.jpg,cc-by-nc,"(c) sparrowsinn, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/305620528
+pleco,Ancistrus,pleco/Ancistrus_673948262.jpg,cc-by-nc,"(c) Tim, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/368972763
+pleco,Ancistrus,pleco/Ancistrus_652356215.jpg,cc-by-nc,"(c) Emily Campbell, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/357657916
+pleco,Ancistrus,pleco/Ancistrus_709558052.jpg,cc-by-nc,"(c) Miguel Leonardo Castelo Nuñez del Prado, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/387485523
+pleco,Ancistrus,pleco/Ancistrus_722398587.jpg,cc-by-nc,"(c) Наталья, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/394074155
+pleco,Ancistrus,pleco/Ancistrus_174450638.jpg,cc-by-nc,"(c) Thomas Wrbka, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/104132925
+pleco,Ancistrus,pleco/Ancistrus_184974224.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/109721026
+pleco,Ancistrus,pleco/Ancistrus_319718976.jpg,cc-by,"(c) Igor Balashov, some rights reserved (CC BY)",https://www.inaturalist.org/observations/183286996
+pleco,Ancistrus,pleco/Ancistrus_584633377.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/323122816
+pleco,Ancistrus,pleco/Ancistrus_687070371.jpg,cc-by-nc,"(c) will4102, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/375808617
+pleco,Ancistrus,pleco/Ancistrus_718742971.jpg,cc-by-nc,"(c) raddo, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/392184840
+pleco,Ancistrus,pleco/Ancistrus_521987358.jpg,cc-by-nc,"(c) Luciano Lima, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/290179673
+pleco,Ancistrus,pleco/Ancistrus_545967095.jpg,cc-by,"(c) olmagon, some rights reserved (CC BY)",https://www.inaturalist.org/observations/302932577
+pleco,Ancistrus,pleco/Ancistrus_60612806.jpg,cc-by-nc,"(c) AJ Goodin, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/38162523
+pleco,Ancistrus,pleco/Ancistrus_65538361.jpg,cc-by-nc,"(c) jorgebrito, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/41320540
+pleco,Ancistrus,pleco/Ancistrus_143525357.jpg,cc-by-nc,"(c) scasillas299, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/87070090
+pleco,Ancistrus,pleco/Ancistrus_267659195.jpg,cc-by-nc,"(c) maxdafishy69, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/154881146
+pleco,Ancistrus,pleco/Ancistrus_755441287.jpg,cc-by-nc,"(c) thegreatdodo, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/410736997
+pleco,Ancistrus,pleco/Ancistrus_550171593.jpg,cc-by-nc,"(c) Daniel Ward, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/305156742
+pleco,Ancistrus,pleco/Ancistrus_463484143.jpg,cc-by-nc,"(c) biolyth, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/258342926
+pleco,Ancistrus,pleco/Ancistrus_130809773.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/79846093
+pleco,Ancistrus,pleco/Ancistrus_528769034.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/293814988
+pleco,Ancistrus,pleco/Ancistrus_359310137.jpg,cc-by-nc,"(c) EmhartVuletich, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/203371249
+pleco,Ancistrus,pleco/Ancistrus_439463271.jpg,cc-by-nc,"(c) Gabriel Broering Rohden, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/246196072
+pleco,Ancistrus,pleco/Ancistrus_661775567.jpg,cc-by-nc,"(c) Kaveer B, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/362578017
+pleco,Ancistrus,pleco/Ancistrus_614446459.jpg,cc-by-nc,"(c) 博物致知, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/337939228
+pleco,Ancistrus,pleco/Ancistrus_617812138.jpg,cc-by-nc,"(c) Карим Миргаязов, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/339598119
+pleco,Ancistrus,pleco/Ancistrus_583740022.jpg,cc-by,"(c) Richard Littauer, some rights reserved (CC BY)",https://www.inaturalist.org/observations/322659753
+pleco,Ancistrus,pleco/Ancistrus_349864607.jpg,cc-by-nc,"(c) yoss96, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/198492466
+pleco,Ancistrus,pleco/Ancistrus_685019956.jpg,cc-by-nc,"(c) lkc57, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/374757750
+pleco,Ancistrus,pleco/Ancistrus_135949257.jpg,cc-by-nc,"(c) axita, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/82810130
+pleco,Ancistrus,pleco/Ancistrus_35948904.jpg,cc-by-nc,"(c) jonafish, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/23197455
+pleco,Ancistrus,pleco/Ancistrus_11664434.jpg,cc-by,"(c) Andy McKay, some rights reserved (CC BY)",https://www.inaturalist.org/observations/8700399
+pleco,Ancistrus,pleco/Ancistrus_418166878.jpg,cc-by-nc,"(c) luis arturo baldez ramirez, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/235158524
+pleco,Ancistrus,pleco/Ancistrus_227692062.jpg,cc-by-nc,"(c) anera, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/133655212
+pleco,Ancistrus,pleco/Ancistrus_95226723.jpg,cc-by-nc,"(c) Edith Mello, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/59593284
+pleco,Ancistrus,pleco/Ancistrus_257118508.jpg,cc-by-nc,"(c) pampelun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/149230915
+pleco,Ancistrus,pleco/Ancistrus_271086442.jpg,cc-by-nc,"(c) Julia, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/156754589
+pleco,Ancistrus,pleco/Ancistrus_568558998.jpg,cc-by-nc,"(c) Louis Beney, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/314811029
+pleco,Ancistrus,pleco/Ancistrus_549696596.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/304899558
+pleco,Ancistrus,pleco/Ancistrus_637556670.jpg,cc-by-nc,"(c) nonext(공인인증서), some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/349493050
+pleco,Ancistrus,pleco/Ancistrus_193322756.jpg,cc-by-nc,"(c) Katherine Wright, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/114509589
+pleco,Ancistrus,pleco/Ancistrus_391519514.jpg,cc-by-nc,"(c) yoss96, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/221097134
+pleco,Ancistrus,pleco/Ancistrus_497884583.jpg,cc-by-nc,"(c) Josef Maynollo, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/277288574
+pleco,Ancistrus,pleco/Ancistrus_395087297.jpg,cc-by,"(c) Jared Shorma, some rights reserved (CC BY)",https://www.inaturalist.org/observations/223020501
+pleco,Ancistrus,pleco/Ancistrus_445509642.jpg,cc-by-nc,"(c) nature 🍄‍🟫, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/249245439
+pleco,Ancistrus,pleco/Ancistrus_185946113.jpg,cc-by-nc,"(c) Hubert Szczygieł, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/110247085
+pleco,Ancistrus,pleco/Ancistrus_693420511.jpg,cc-by-nc,"(c) kjit, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/379102155
+pleco,Ancistrus,pleco/Ancistrus_584371239.jpg,cc-by,"(c) Donald Davesne, some rights reserved (CC BY)",https://www.inaturalist.org/observations/322986999
+pleco,Ancistrus,pleco/Ancistrus_584371596.jpg,cc-by,"(c) Donald Davesne, some rights reserved (CC BY)",https://www.inaturalist.org/observations/322987021
+pleco,Ancistrus,pleco/Ancistrus_581845488.jpg,cc-by-nc,"(c) jaykotan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/321710107
+pleco,Ancistrus,pleco/Ancistrus_613506656.jpg,cc-by-nc,"(c) nachobarragan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/337479955
+pleco,Ancistrus,pleco/Ancistrus_342107844.jpg,cc-by-nc,"(c) kalynjarmon, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/194599695
+pleco,Ancistrus,pleco/Ancistrus_315845069.jpg,cc-by-nc,"(c) giraffeman, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/181242340
+pleco,Ancistrus,pleco/Ancistrus_353352039.jpg,cc-by-nc,"(c) Thomas Menut, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/200294347
+pleco,Ancistrus,pleco/Ancistrus_469082286.jpg,cc-by-nc,"(c) Aleksandr_Levon, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/261134770
+pleco,Ancistrus,pleco/Ancistrus_509306838.jpg,cc-by-nc,"(c) Ricardo Nieto, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/283444251
+pleco,Ancistrus,pleco/Ancistrus_505501704.jpg,cc-by-nc,"(c) mollyevh, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/281405120
+pleco,Ancistrus,pleco/Ancistrus_45705947.jpg,cc-by,"(c) Diogo Luiz, some rights reserved (CC BY)",https://www.inaturalist.org/observations/29290910
+pleco,Ancistrus,pleco/Ancistrus_713118903.jpg,cc-by-nc,"(c) Nicholas Dintelmann, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/389321322
+pleco,Ancistrus,pleco/Ancistrus_664773051.jpg,cc-by-nc,"(c) Alexander Sherer, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/364155075
+pleco,Ancistrus,pleco/Ancistrus_655115228.jpg,cc-by-nc,"(c) Martinez-Diaz M, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/359080156
+pleco,Ancistrus,pleco/Ancistrus_526051887.jpg,cc-by-nc,"(c) pendres, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/292327231
+pleco,Ancistrus,pleco/Ancistrus_155499231.jpg,cc-by-nc,"(c) Alonso Ródenas Fernández, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/93792842
+pleco,Ancistrus,pleco/Ancistrus_330987845.jpg,cc-by,"(c) Kaden Slone, some rights reserved (CC BY)",https://www.inaturalist.org/observations/189012279
+pleco,Ancistrus,pleco/Ancistrus_396233756.jpg,cc-by-nc,"(c) Luana Rickli, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/223613168
+pleco,Ancistrus,pleco/Ancistrus_505341370.jpg,cc-by-nc,"(c) Bryan Ramdeen, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/281322822
+pleco,Ancistrus,pleco/Ancistrus_108807452.jpg,cc-by-nc,"(c) Matías Zarucki, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/67356984
+pleco,Ancistrus,pleco/Ancistrus_457485073.jpg,cc-by-nc,"(c) Joreu Henrique, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/255295179
+pleco,Ancistrus,pleco/Ancistrus_448218455.jpg,cc-by,"(c) Jared Shorma, some rights reserved (CC BY)",https://www.inaturalist.org/observations/250604848
+pleco,Ancistrus,pleco/Ancistrus_342239666.jpg,cc-by-nc,"(c) Sadie Hickey, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/194664768
+pleco,Ancistrus,pleco/Ancistrus_584633321.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/323122803
+pleco,Ancistrus,pleco/Ancistrus_425189888.jpg,cc-by-nc,"(c) albaarn, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/238794876
+pleco,Ancistrus,pleco/Ancistrus_700711962.jpg,cc-by-nc,"(c) Julian, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/382880427
+pleco,Ancistrus,pleco/Ancistrus_719964545.jpg,cc-by-nc,"(c) Cece Kaluwa, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/392832923
+pleco,Ancistrus,pleco/Ancistrus_636792171.jpg,cc-by-nc,"(c) Water, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/349108269
+pleco,Ancistrus,pleco/Ancistrus_619132021.jpg,cc-by,"(c) Josh Baryia, some rights reserved (CC BY)",https://www.inaturalist.org/observations/340241917
+pleco,Ancistrus,pleco/Ancistrus_622038060.jpg,cc-by-nc,"(c) Caroline Ramos, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/341664543
+pleco,Ancistrus,pleco/Ancistrus_542959512.jpg,cc-by-nc,"(c) lausc2, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/301317774
+pleco,Ancistrus,pleco/Ancistrus_63699170.jpg,cc-by-nc,"(c) Damian Zabala, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/40105865
+pleco,Ancistrus,pleco/Ancistrus_253898532.jpg,cc-by-nc,"(c) alixxx7538, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/147541182
+pleco,Ancistrus,pleco/Ancistrus_256247957.jpg,cc-by-nc,"(c) bubisan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/148767413
+pleco,Ancistrus,pleco/Ancistrus_324745960.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/185897407
+pleco,Ancistrus,pleco/Ancistrus_466603925.jpg,cc-by-nc,"(c) ll_ll, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/257282243
+pleco,Ancistrus,pleco/Ancistrus_465020033.jpg,cc-by-nc,"(c) pampelun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/259095167
+pleco,Ancistrus,pleco/Ancistrus_495087727.jpg,cc-by-nc,"(c) Hubert Szczygieł, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/275539829
+pleco,Ancistrus,pleco/Ancistrus_483704350.jpg,cc-by-nc,"(c) Dexter Chiclo, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/269053275
+pleco,Ancistrus,pleco/Ancistrus_384141146.jpg,cc-by-nc,"(c) Rafa Weber Deprá, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/217164981
+pleco,Ancistrus,pleco/Ancistrus_483153258.jpg,cc-by,"(c) Daniel Schelesky, some rights reserved (CC BY)",https://www.inaturalist.org/observations/268770289
+pleco,Ancistrus,pleco/Ancistrus_751970717.jpg,cc-by-nc,"(c) Gustavo Gonsioroski, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/409024718
+pleco,Ancistrus,pleco/Ancistrus_614495964.jpg,cc-by,"(c) Jackson Withey, some rights reserved (CC BY)",https://www.inaturalist.org/observations/337962095
+pleco,Ancistrus,pleco/Ancistrus_613506796.jpg,cc-by-nc,"(c) nachobarragan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/337479959
+corydoras,Corydoras,corydoras/Corydoras_685632635.jpg,cc-by-nc,"(c) Aquatic Ecosystem Health, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/375079544
+corydoras,Corydoras,corydoras/Corydoras_334574786.jpg,cc-by-nc,"(c) María Fernanda Goracy, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/190805269
+corydoras,Corydoras,corydoras/Corydoras_463828136.jpg,cc-by-nc,"(c) catta, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/258514515
+corydoras,Corydoras,corydoras/Corydoras_622999436.jpg,cc-by-nc,"(c) marcelocasacuberta, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/342144141
+corydoras,Corydoras,corydoras/Corydoras_528033559.jpg,cc-by-nc,"(c) JanVermeer, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/293373789
+corydoras,Corydoras,corydoras/Corydoras_454429281.jpg,cc-by,"(c) Valentín Alfano, some rights reserved (CC BY)",https://www.inaturalist.org/observations/253762023
+corydoras,Corydoras,corydoras/Corydoras_293463793.jpg,cc-by-nc,"(c) Zane Libke, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/169280660
+corydoras,Corydoras,corydoras/Corydoras_132127161.jpg,cc-by-nc,"(c) julianotortelli, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/80608982
+corydoras,Corydoras,corydoras/Corydoras_696106999.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/380491099
+corydoras,Corydoras,corydoras/Corydoras_64673234.jpg,cc-by-nc,"(c) Gonzalo Diaz, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/40797330
+corydoras,Corydoras,corydoras/Corydoras_347207428.jpg,cc-by,"(c) Douglas Lopes, some rights reserved (CC BY)",https://www.inaturalist.org/observations/197174005
+corydoras,Corydoras,corydoras/Corydoras_18551494.jpg,cc-by,"(c) Michael Bakker Paiva, some rights reserved (CC BY)",https://www.inaturalist.org/observations/12795592
+corydoras,Corydoras,corydoras/Corydoras_45975398.jpg,cc-by,"(c) Diogo Luiz, some rights reserved (CC BY)",https://www.inaturalist.org/observations/29458756
+corydoras,Corydoras,corydoras/Corydoras_282618217.jpg,cc-by-nc,"(c) Emily Aite, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/163404435
+corydoras,Corydoras,corydoras/Corydoras_756118967.jpg,cc-by-nc,"(c) Nick Volpe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/411059198
+corydoras,Corydoras,corydoras/Corydoras_367508465.jpg,cc-by-nc,"(c) Sébastien SANT, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/207749673
+corydoras,Corydoras,corydoras/Corydoras_393919348.jpg,cc-by-nc,"(c) Eduardo Medina, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/222380187
+corydoras,Corydoras,corydoras/Corydoras_608658721.jpg,cc-by-nc,"(c) cassfish, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/335082893
+corydoras,Corydoras,corydoras/Corydoras_337244742.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/192145331
+corydoras,Corydoras,corydoras/Corydoras_511008916.jpg,cc-by-nc,"(c) Pablo Edgardo Lucconi Grisolia, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/284351181
+corydoras,Corydoras,corydoras/Corydoras_715972809.jpg,cc-by-nc,"(c) Nicolás Botzman Ghenadenik, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/390781066
+corydoras,Corydoras,corydoras/Corydoras_13153365.jpg,cc-by-nc-sa,"(c) Rich Hoyer, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/9633573
+corydoras,Corydoras,corydoras/Corydoras_362376659.jpg,cc-by-nc,"(c) El Naturalista, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/204980767
+corydoras,Corydoras,corydoras/Corydoras_608658728.jpg,cc-by-nc,"(c) cassfish, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/335082897
+corydoras,Corydoras,corydoras/Corydoras_493838577.jpg,cc-by-nc,"(c) Hubert Szczygieł, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/274833806
+corydoras,Corydoras,corydoras/Corydoras_381027662.jpg,cc-by-nc,"(c) Guadalupe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/215509144
+corydoras,Corydoras,corydoras/Corydoras_616649042.jpg,cc-by-nc,"(c) Rodrigo Fariña, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/339029631
+corydoras,Corydoras,corydoras/Corydoras_112482386.jpg,cc-by-nc,"(c) Matías Zarucki, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/69328030
+corydoras,Corydoras,corydoras/Corydoras_398532527.jpg,cc-by-nc,"(c) pampelun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/224828166
+corydoras,Corydoras,corydoras/Corydoras_481595834.jpg,cc-by,"(c) Valentín Alfano, some rights reserved (CC BY)",https://www.inaturalist.org/observations/267956433
+corydoras,Corydoras,corydoras/Corydoras_345513076.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/196278084
+corydoras,Corydoras,corydoras/Corydoras_545828209.jpg,cc-by-nc,"(c) animaluki, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/302855460
+corydoras,Corydoras,corydoras/Corydoras_626884444.jpg,cc-by-nc,"(c) Nick Volpe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/344090928
+corydoras,Corydoras,corydoras/Corydoras_17137633.jpg,cc-by-nc,"(c) mancat, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/11965493
+corydoras,Corydoras,corydoras/Corydoras_250972610.jpg,cc-by-nc,"(c) Douglas Meyer, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/146032585
+corydoras,Corydoras,corydoras/Corydoras_472327008.jpg,cc-by,"(c) Lucas Mantelo Cruz, some rights reserved (CC BY)",https://www.inaturalist.org/observations/262967831
+corydoras,Corydoras,corydoras/Corydoras_755406984.jpg,cc-by-nc,"(c) WANDA WIJAYA, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/410704264
+corydoras,Corydoras,corydoras/Corydoras_396136115.jpg,cc-by-nc,"(c) pampelun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/223561817
+corydoras,Corydoras,corydoras/Corydoras_17761714.jpg,cc-by-nc,"(c) Gustavo Casás, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/12336430
+corydoras,Corydoras,corydoras/Corydoras_262814206.jpg,cc-by-nc-sa,"(c) Aiman Azmi, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/152256247
+corydoras,Corydoras,corydoras/Corydoras_564877020.jpg,cc-by-nc,"(c) aquarist-watch, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/312837376
+corydoras,Corydoras,corydoras/Corydoras_692016050.jpg,cc-by-nc,"(c) Thomas Menut, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/378378875
+corydoras,Corydoras,corydoras/Corydoras_608661953.jpg,cc-by-nc,"(c) cassfish, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/335084781
+corydoras,Corydoras,corydoras/Corydoras_589695879.jpg,cc-by-nc,"(c) aquarist-watch, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/325674004
+corydoras,Corydoras,corydoras/Corydoras_676718143.jpg,cc-by-nc,"(c) Gabriel Broering Rohden, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/370436574
+corydoras,Corydoras,corydoras/Corydoras_676277656.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/370195089
+corydoras,Corydoras,corydoras/Corydoras_56584149.jpg,cc-by-nc,"(c) Johana Valencia, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/35850520
+corydoras,Corydoras,corydoras/Corydoras_756119411.jpg,cc-by-nc,"(c) Nick Volpe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/411059230
+corydoras,Corydoras,corydoras/Corydoras_571786755.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/316471185
+corydoras,Corydoras,corydoras/Corydoras_743753938.jpg,cc-by-nc-sa,"(c) Aiman Azmi, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/404959222
+corydoras,Corydoras,corydoras/Corydoras_311135702.jpg,cc-by-nc,"(c) Paulo Robson de Souza, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/178771821
+corydoras,Corydoras,corydoras/Corydoras_218243266.jpg,cc-by-nc,"(c) Henry Miller Alexandre, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/128484624
+corydoras,Corydoras,corydoras/Corydoras_201634922.jpg,cc-by-nc,"(c) Zarek, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/119289897
+corydoras,Corydoras,corydoras/Corydoras_346102250.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/196628128
+corydoras,Corydoras,corydoras/Corydoras_1127041.jpg,cc-by,"(c) Nicolas Olejnik, some rights reserved (CC BY)",http://www.inaturalist.org/observations/887468
+corydoras,Corydoras,corydoras/Corydoras_564461227.jpg,cc-by-nc,"(c) aquarist-watch, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/312620333
+corydoras,Corydoras,corydoras/Corydoras_58881884.jpg,cc-by-nc,"(c) keithandmarchant, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/37134450
+corydoras,Corydoras,corydoras/Corydoras_626879824.jpg,cc-by-nc,"(c) Nick Volpe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/344090907
+corydoras,Corydoras,corydoras/Corydoras_608545140.jpg,cc-by-nc,"(c) cassfish, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/335028058
+corydoras,Corydoras,corydoras/Corydoras_142698416.jpg,cc-by-nc,"(c) gregory_nielsen, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/86604446
+corydoras,Corydoras,corydoras/Corydoras_712881704.jpg,cc-by-nc,"(c) Macarena Espinoza, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/389198751
+corydoras,Corydoras,corydoras/Corydoras_592415988.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/327038821
+corydoras,Corydoras,corydoras/Corydoras_331824745.jpg,cc-by,"(c) facundo cortondo, some rights reserved (CC BY)",https://www.inaturalist.org/observations/189423066
+corydoras,Corydoras,corydoras/Corydoras_238028908.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/139192783
+corydoras,Corydoras,corydoras/Corydoras_339569946.jpg,cc-by,"(c) Daniel Schelesky, some rights reserved (CC BY)",https://www.inaturalist.org/observations/193310384
+corydoras,Corydoras,corydoras/Corydoras_571790857.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/316473758
+corydoras,Corydoras,corydoras/Corydoras_239171387.jpg,cc-by-nc,"(c) Facundo Varela Barros, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/139796282
+corydoras,Corydoras,corydoras/Corydoras_63402655.jpg,cc-by-sa,"(c) Ramon and Suzanne Vargas, some rights reserved (CC BY-SA)",https://www.inaturalist.org/observations/39931824
+corydoras,Corydoras,corydoras/Corydoras_656062533.jpg,cc-by-nc,"(c) jmjoaolopes, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/359573847
+corydoras,Corydoras,corydoras/Corydoras_224058528.jpg,cc-by-nc,"(c) fireflystorm, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/131645412
+corydoras,Corydoras,corydoras/Corydoras_422777888.jpg,cc-by-nc,"(c) inzaenity, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/237547313
+corydoras,Corydoras,corydoras/Corydoras_279195098.jpg,cc-by-nc,"(c) vgsaladiaz, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/161521814
+corydoras,Corydoras,corydoras/Corydoras_320915728.jpg,cc-by-nc,"(c) inzaenity, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/183901992
+corydoras,Corydoras,corydoras/Corydoras_305692933.jpg,cc-by-nc,"(c) lindaqt, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/175872432
+corydoras,Corydoras,corydoras/Corydoras_406190849.jpg,cc-by-nc,"(c) kiriuozoru, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/228868271
+corydoras,Corydoras,corydoras/Corydoras_249056408.jpg,cc-by-nc,"(c) wildlife2007, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/145032844
+corydoras,Corydoras,corydoras/Corydoras_249056839.jpg,cc-by-nc,"(c) wildlife2007, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/145032853
+corydoras,Corydoras,corydoras/Corydoras_220640361.jpg,cc-by-nc,"(c) H L Ooi, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/129802504
+corydoras,Corydoras,corydoras/Corydoras_617707294.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/339545420
+corydoras,Corydoras,corydoras/Corydoras_77551900.jpg,cc-by-nc,"(c) jeepgirl91, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/48864776
+corydoras,Corydoras,corydoras/Corydoras_501906967.jpg,cc-by-nc,"(c) rosemary, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/279500537
+corydoras,Corydoras,corydoras/Corydoras_3001135.jpg,cc-by-nc,"(c) soulflower_ecological, some rights reserved (CC BY-NC)",http://www.inaturalist.org/observations/2670754
+corydoras,Corydoras,corydoras/Corydoras_315906083.jpg,cc-by-nc,"(c) giraffeman, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/181275186
+corydoras,Corydoras,corydoras/Corydoras_659851269.jpg,cc-by-nc,"(c) Daniel Piazza, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/361557641
+corydoras,Corydoras,corydoras/Corydoras_517623475.jpg,cc-by-nc,"(c) Sergio Galeano, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/287861053
+corydoras,Corydoras,corydoras/Corydoras_148055982.jpg,cc-by-nc-sa,"(c) Nuno Veríssimo P., some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/89646096
+corydoras,Corydoras,corydoras/Corydoras_731287618.jpg,cc-by-nc,"(c) chisu_lavender, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/398632426
+corydoras,Corydoras,corydoras/Corydoras_728447937.jpg,cc-by-nc,"(c) Camille Robin, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/397182100
+corydoras,Corydoras,corydoras/Corydoras_79109933.jpg,cc-by-nc,"(c) nicolettasaracavolpini, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/49827087
+corydoras,Corydoras,corydoras/Corydoras_476769145.jpg,cc-by-nc,"(c) altesheupferd, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/265432194
+corydoras,Corydoras,corydoras/Corydoras_347162529.jpg,cc-by,"(c) Kane Sandoval, some rights reserved (CC BY)",https://www.inaturalist.org/observations/197150506
+corydoras,Corydoras,corydoras/Corydoras_484104879.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/269256469
+corydoras,Corydoras,corydoras/Corydoras_676290629.jpg,cc-by-nc,"(c) Sebastián Matías Benavente, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/370201405
+corydoras,Corydoras,corydoras/Corydoras_297823337.jpg,cc-by,"(c) Eduardo Luis Beltrocco, some rights reserved (CC BY)",https://www.inaturalist.org/observations/171619554
+corydoras,Corydoras,corydoras/Corydoras_608658729.jpg,cc-by-nc,"(c) cassfish, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/335082898
+corydoras,Corydoras,corydoras/Corydoras_726562616.jpg,cc-by,"(c) Pablo Silva, some rights reserved (CC BY)",https://www.inaturalist.org/observations/396199156
+corydoras,Corydoras,corydoras/Corydoras_613452528.jpg,cc-by-nc,"(c) Shane S, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/337453485
+corydoras,Corydoras,corydoras/Corydoras_450413048.jpg,cc-by,"(c) Luis Parravicini, some rights reserved (CC BY)",https://www.inaturalist.org/observations/251698201
+corydoras,Corydoras,corydoras/Corydoras_352600804.jpg,cc-by-nc,"(c) Karol Łanocha, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/199905254
+corydoras,Corydoras,corydoras/Corydoras_467225776.jpg,cc-by,"(c) Zakqary Roy, some rights reserved (CC BY)",https://www.inaturalist.org/observations/260197951
+corydoras,Corydoras,corydoras/Corydoras_297861436.jpg,cc-by-nc,"(c) Andrea Talone Rìo, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/171639376
+corydoras,Corydoras,corydoras/Corydoras_142957503.jpg,cc-by-nc,"(c) gregory_nielsen, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/86746791
+corydoras,Corydoras,corydoras/Corydoras_269336027.jpg,cc-by,"(c) Lobed Homunculus, some rights reserved (CC BY)",https://www.inaturalist.org/observations/155792979
+corydoras,Corydoras,corydoras/Corydoras_110785839.jpg,cc-by-nc,"(c) lovro24, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/68421784
+corydoras,Corydoras,corydoras/Corydoras_712213978.jpg,cc-by-nc,"(c) justin gann, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/388829395
+corydoras,Corydoras,corydoras/Corydoras_584633409.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/323122822
+corydoras,Corydoras,corydoras/Corydoras_716014021.jpg,cc-by-nc,"(c) al2411, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/390803056
+corydoras,Corydoras,corydoras/Corydoras_347706629.jpg,cc-by-nc,"(c) Shane S, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/197420413
+corydoras,Corydoras,corydoras/Corydoras_639052661.jpg,cc-by-nc,"(c) Campbell Kerr, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/350260703
+corydoras,Corydoras,corydoras/Corydoras_179490757.jpg,cc-by,"(c) Diogo Luiz, some rights reserved (CC BY)",https://www.inaturalist.org/observations/106799233
+corydoras,Corydoras,corydoras/Corydoras_184975277.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/109721579
+corydoras,Corydoras,corydoras/Corydoras_201631258.jpg,cc-by-nc,"(c) Zarek, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/119287746
+corydoras,Corydoras,corydoras/Corydoras_619321620.jpg,cc-by-nc,"(c) Karol Łanocha, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/340337202
+corydoras,Corydoras,corydoras/Corydoras_120905260.jpg,cc-by-nc,"(c) erwagner19, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/74007256
+corydoras,Corydoras,corydoras/Corydoras_122244017.jpg,cc-by-nc,"(c) hlknight, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/74769577
+corydoras,Corydoras,corydoras/Corydoras_112316730.jpg,cc-by-nc,"(c) Matías Zarucki, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/69243196
+corydoras,Corydoras,corydoras/Corydoras_599583096.jpg,cc-by-nc,"(c) EmhartVuletich, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/330624878
+corydoras,Corydoras,corydoras/Corydoras_575350740.jpg,cc-by-nc,"(c) 博物致知, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/318352624
+corydoras,Corydoras,corydoras/Corydoras_710969989.jpg,cc-by-nc,"(c) Niran Anurakpongsathorn, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/388208797
+corydoras,Corydoras,corydoras/Corydoras_241328397.jpg,cc-by-nc,"(c) DANIEL OSCAR MOLINA, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/140935152
+corydoras,Corydoras,corydoras/Corydoras_220648024.jpg,cc-by-nc,"(c) birdhex, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/129806687
+corydoras,Corydoras,corydoras/Corydoras_219394848.jpg,cc-by-nc,"(c) DANIEL OSCAR MOLINA, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/129123589
+corydoras,Corydoras,corydoras/Corydoras_244600857.jpg,cc-by-nc,"(c) Guille Ivan Spajic, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/142649455
+corydoras,Corydoras,corydoras/Corydoras_8985021.jpg,cc-by-nc,"(c) Steven Kurniawidjaja, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/7010194
+corydoras,Corydoras,corydoras/Corydoras_55944246.jpg,cc-by-nc,"(c) bernice_bbb, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/35476787
+corydoras,Corydoras,corydoras/Corydoras_576927707.jpg,cc-by-nc,"(c) zac_rodri, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/319174459
+corydoras,Corydoras,corydoras/Corydoras_615208697.jpg,cc-by-nc,"(c) 博物致知, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/338312714
+corydoras,Corydoras,corydoras/Corydoras_612739229.jpg,cc-by-nc,"(c) Martin Arregui, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/337107776
+corydoras,Corydoras,corydoras/Corydoras_416139608.jpg,cc-by,"(c) Schrodiskitten, some rights reserved (CC BY)",https://www.inaturalist.org/observations/234110027
+corydoras,Corydoras,corydoras/Corydoras_398531967.jpg,cc-by-nc,"(c) pampelun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/224827868
+corydoras,Corydoras,corydoras/Corydoras_381959086.jpg,cc-by-nc,"(c) morgiemorgue, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/216001914
+corydoras,Corydoras,corydoras/Corydoras_470813872.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/262016933
+corydoras,Corydoras,corydoras/Corydoras_467251648.jpg,cc-by,"(c) Zakqary Roy, some rights reserved (CC BY)",https://www.inaturalist.org/observations/260211022
+corydoras,Corydoras,corydoras/Corydoras_472356069.jpg,cc-by-nc,"(c) inzaenity, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/262982316
+corydoras,Corydoras,corydoras/Corydoras_471422354.jpg,cc-by-nc,"(c) carp891, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/262412615
+corydoras,Corydoras,corydoras/Corydoras_340884908.jpg,cc-by-nc,"(c) lucasjimenez409, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/193994500
+corydoras,Corydoras,corydoras/Corydoras_363893681.jpg,cc-by-nc,"(c) joshua-m, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/205780392
+corydoras,Corydoras,corydoras/Corydoras_359315087.jpg,cc-by-nc,"(c) EmhartVuletich, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/203374272
+corydoras,Corydoras,corydoras/Corydoras_504514372.jpg,cc-by,"(c) olmagon, some rights reserved (CC BY)",https://www.inaturalist.org/observations/280882992
+corydoras,Corydoras,corydoras/Corydoras_554575503.jpg,cc-by-nc,"(c) Cody Harvey, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/307457112
+corydoras,Corydoras,corydoras/Corydoras_562327048.jpg,cc-by-nc,"(c) Nathen Andres Prado, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/311501029
+corydoras,Corydoras,corydoras/Corydoras_740708573.jpg,cc-by-nc,"(c) inzaenity, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/403423403
+corydoras,Corydoras,corydoras/Corydoras_357004616.jpg,cc-by-nc,"(c) Bruno R. Möller, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/202169033
+corydoras,Corydoras,corydoras/Corydoras_130817261.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/79850095
+corydoras,Corydoras,corydoras/Corydoras_79492000.jpg,cc-by-nc,"(c) naturegirlsx3, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/50061864
+corydoras,Corydoras,corydoras/Corydoras_427516631.jpg,cc-by-sa,"(c) Henrique Bitencourt, some rights reserved (CC BY-SA)",https://www.inaturalist.org/observations/239995663
+corydoras,Corydoras,corydoras/Corydoras_470814287.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/262017376
+corydoras,Corydoras,corydoras/Corydoras_453804655.jpg,cc-by-nc,"(c) Karol Łanocha, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/253445794
+corydoras,Corydoras,corydoras/Corydoras_352957099.jpg,cc-by-nc,"(c) Karol Łanocha, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/200090067
+corydoras,Corydoras,corydoras/Corydoras_479569733.jpg,cc-by-nc,"(c) hey hey, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/266895152
+corydoras,Corydoras,corydoras/Corydoras_731287623.jpg,cc-by-nc,"(c) chisu_lavender, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/398632428
+corydoras,Corydoras,corydoras/Corydoras_130765734.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/79819972
+corydoras,Corydoras,corydoras/Corydoras_346243658.jpg,cc-by-nc,"(c) Shane S, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/196698194
+corydoras,Corydoras,corydoras/Corydoras_342421499.jpg,cc-by-nc,"(c) Pedro Joaquin Soto, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/194753511
+corydoras,Corydoras,corydoras/Corydoras_494028843.jpg,cc-by-nc,"(c) Valerie López Saldia, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/274860979
+corydoras,Corydoras,corydoras/Corydoras_346076064.jpg,cc-by-nc,"(c) Shane S, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/196592984
+corydoras,Corydoras,corydoras/Corydoras_563519367.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/312133173
+corydoras,Corydoras,corydoras/Corydoras_211267651.jpg,cc-by-nc,"(c) giraffeman, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/124633307
+corydoras,Corydoras,corydoras/Corydoras_75073260.jpg,cc-by-nc,"(c) redcobra49, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/47336440
+corydoras,Corydoras,corydoras/Corydoras_617424230.jpg,cc-by,"(c) Gabriel, some rights reserved (CC BY)",https://www.inaturalist.org/observations/339406033
+corydoras,Corydoras,corydoras/Corydoras_549706236.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/304904683
+corydoras,Corydoras,corydoras/Corydoras_584633252.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/323122792
+corydoras,Corydoras,corydoras/Corydoras_584633405.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/323122821
+corydoras,Corydoras,corydoras/Corydoras_584633411.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/323122823
+corydoras,Corydoras,corydoras/Corydoras_327650326.jpg,cc-by,"(c) Igor Balashov, some rights reserved (CC BY)",https://www.inaturalist.org/observations/187368366
+corydoras,Corydoras,corydoras/Corydoras_149815984.jpg,cc-by-nc-sa,"(c) Nuno Veríssimo P., some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/90634140
+corydoras,Corydoras,corydoras/Corydoras_345073961.jpg,cc-by-nc,"(c) Shane S, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/196057633
+corydoras,Corydoras,corydoras/Corydoras_127933593.jpg,cc-by-nc,"(c) Milton Araujo, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/78191395
+corydoras,Corydoras,corydoras/Corydoras_160145328.jpg,cc-by-nc,"(c) domioli96, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/96399885
+corydoras,Corydoras,corydoras/Corydoras_659852809.jpg,cc-by-nc,"(c) Daniel Piazza, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/361558363
+corydoras,Corydoras,corydoras/Corydoras_523205148.jpg,cc-by-nc,"(c) Reid Doucette, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/290822541
+corydoras,Corydoras,corydoras/Corydoras_514646260.jpg,cc-by-nc,"(c) Arnaud Aury, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/286280783
+corydoras,Corydoras,corydoras/Corydoras_251405569.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/146253569
+corydoras,Corydoras,corydoras/Corydoras_549438592.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/304770727
+corydoras,Corydoras,corydoras/Corydoras_596877349.jpg,cc-by-nc,"(c) VicFigBuddha, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/329295835
+corydoras,Corydoras,corydoras/Corydoras_608442588.jpg,cc-by-nc,"(c) jacobdevaughn, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/334978711
+corydoras,Corydoras,corydoras/Corydoras_651651209.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/357297442
+corydoras,Corydoras,corydoras/Corydoras_732897784.jpg,cc-by-nc,"(c) justin gann, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/399462218
+corydoras,Corydoras,corydoras/Corydoras_578882382.jpg,cc-by-nc,"(c) Braian Brane, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/320191682
+corydoras,Corydoras,corydoras/Corydoras_697268913.jpg,cc-by-nc,"(c) trst_89, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/381091672
+corydoras,Corydoras,corydoras/Corydoras_584633656.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/323122870
+corydoras,Corydoras,corydoras/Corydoras_737706603.jpg,cc-by-nc,"(c) JC, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/401895620
+corydoras,Corydoras,corydoras/Corydoras_731097350.jpg,cc-by-nc,"(c) justin gann, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/398539177
+corydoras,Corydoras,corydoras/Corydoras_509733719.jpg,cc-by-nc,"(c) goth_clown, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/283671191
+corydoras,Corydoras,corydoras/Corydoras_499873849.jpg,cc-by-nc,"(c) maddisonbice, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/278392121
+corydoras,Corydoras,corydoras/Corydoras_149510514.jpg,cc-by-nc-sa,"(c) Nuno Veríssimo P., some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/90462495
+corydoras,Corydoras,corydoras/Corydoras_619047447.jpg,cc-by-nc,"(c) 1MrCow1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/340201195
+corydoras,Corydoras,corydoras/Corydoras_636409241.jpg,cc-by-nc-sa,"(c) kotatsuleo, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/348907856
+corydoras,Corydoras,corydoras/Corydoras_339904169.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/193489473
+corydoras,Corydoras,corydoras/Corydoras_4897729.jpg,cc-by-nc,"(c) Giverny, some rights reserved (CC BY-NC)",http://naturewatch.org.nz/observations/4118676
+corydoras,Corydoras,corydoras/Corydoras_594755863.jpg,cc-by-nc,"(c) Brian Wulker, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/328243111
+corydoras,Corydoras,corydoras/Corydoras_344464402.jpg,cc-by-nc,"(c) Santiago Mailhos, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/195753687
+corydoras,Corydoras,corydoras/Corydoras_351584402.jpg,cc-by-nc,"(c) DANIEL OSCAR MOLINA, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/199368645
+corydoras,Corydoras,corydoras/Corydoras_744738175.jpg,cc-by-nc,"(c) Cindy Caine, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/405319884
+corydoras,Corydoras,corydoras/Corydoras_436158295.jpg,cc-by-nc,"(c) marcosfurtado, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/244511305
+corydoras,Corydoras,corydoras/Corydoras_521952147.jpg,cc-by-nc,"(c) olgacarmo, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/290161724
+corydoras,Corydoras,corydoras/Corydoras_661221361.jpg,cc-by-nc-sa,"(c) kotatsuleo, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/362280555
+corydoras,Corydoras,corydoras/Corydoras_562225614.jpg,cc-by-nc,"(c) Maura Fernandez, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/311446400
+corydoras,Corydoras,corydoras/Corydoras_16501193.jpg,cc-by-nc,"(c) funnyreader, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/11555928
+corydoras,Corydoras,corydoras/Corydoras_605686340.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/333624560
+corydoras,Corydoras,corydoras/Corydoras_562225614.jpg,cc-by-nc,"(c) Maura Fernandez, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/311446400
+corydoras,Corydoras,corydoras/Corydoras_4897729.jpg,cc-by-nc,"(c) Giverny, some rights reserved (CC BY-NC)",http://naturewatch.org.nz/observations/4118676
+corydoras,Corydoras,corydoras/Corydoras_535730910.jpg,cc-by-nc,"(c) Maria Celinda Paulo Quico, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/297470780
+corydoras,Corydoras,corydoras/Corydoras_360280438.jpg,cc-by-nc,"(c) Santiago Cejas, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/203877064
+corydoras,Corydoras,corydoras/Corydoras_351584402.jpg,cc-by-nc,"(c) DANIEL OSCAR MOLINA, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/199368645
+corydoras,Corydoras,corydoras/Corydoras_436158295.jpg,cc-by-nc,"(c) marcosfurtado, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/244511305
+corydoras,Corydoras,corydoras/Corydoras_618132915.jpg,cc-by,"(c) Celso Henrique Varela Rios, some rights reserved (CC BY)",https://www.inaturalist.org/observations/339757831
+corydoras,Corydoras,corydoras/Corydoras_594755863.jpg,cc-by-nc,"(c) Brian Wulker, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/328243111
+corydoras,Corydoras,corydoras/Corydoras_619047447.jpg,cc-by-nc,"(c) 1MrCow1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/340201195
+corydoras,Corydoras,corydoras/Corydoras_606214596.jpg,cc-by-nc,"(c) Camila Von, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/333885698
+corydoras,Corydoras,corydoras/Corydoras_200429095.jpg,cc-by-nc-sa,"(c) Aiman Azmi, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/118614108
+corydoras,Corydoras,corydoras/Corydoras_567154631.jpg,cc-by-nc,"(c) Isabel Keefe, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/314029157
+corydoras,Corydoras,corydoras/Corydoras_758749038.jpg,cc-by-nc,"(c) justin gann, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/412357984
+corydoras,Corydoras,corydoras/Corydoras_325642960.jpg,cc-by-nc,"(c) Evan Hessels, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/186355532
+corydoras,Corydoras,corydoras/Corydoras_359165187.jpg,cc-by-nc,"(c) Bruno R. Möller, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/203297337
+corydoras,Corydoras,corydoras/Corydoras_322763537.jpg,cc-by-nc,"(c) nachobarragan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/184871305
+corydoras,Corydoras,corydoras/Corydoras_142704345.jpg,cc-by-nc,"(c) gregory_nielsen, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/86607903
+corydoras,Corydoras,corydoras/Corydoras_593955086.jpg,cc-by-nc,"(c) citro250, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/327821161
+corydoras,Corydoras,corydoras/Corydoras_617708087.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/339545801
+corydoras,Corydoras,corydoras/Corydoras_362210087.jpg,cc-by-nc,"(c) sofiacena2, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/204889346
+corydoras,Corydoras,corydoras/Corydoras_584633329.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/323122805
+corydoras,Corydoras,corydoras/Corydoras_584633532.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/323122854
+corydoras,Corydoras,corydoras/Corydoras_643263946.jpg,cc-by,"(c) Kaden Slone, some rights reserved (CC BY)",https://www.inaturalist.org/observations/352437306
+corydoras,Corydoras,corydoras/Corydoras_191911299.jpg,cc-by-nc,"(c) DANIEL OSCAR MOLINA, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/113600325
+corydoras,Corydoras,corydoras/Corydoras_191648665.jpg,cc-by-nc-sa,"(c) Alessandro Mattedi, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/113435815
+corydoras,Corydoras,corydoras/Corydoras_562320090.jpg,cc-by-nc,"(c) Nathen Andres Prado, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/311495522
+corydoras,Corydoras,corydoras/Corydoras_563516876.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/312131960
+corydoras,Corydoras,corydoras/Corydoras_99814803.jpg,cc-by-nc,"(c) alexqro-zac, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/60104045
+corydoras,Corydoras,corydoras/Corydoras_122850515.jpg,cc-by-nc,"(c) famulleeagard, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/75117607
+corydoras,Corydoras,corydoras/Corydoras_337769758.jpg,cc-by-nc,"(c) Saifudeen Muhammad, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/192414141
+corydoras,Corydoras,corydoras/Corydoras_638643855.jpg,cc-by-nc,"(c) Mario Aliana Pedrosa, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/350053750
+corydoras,Corydoras,corydoras/Corydoras_599577492.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/330629830
+corydoras,Corydoras,corydoras/Corydoras_584633429.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/323122829
+corydoras,Corydoras,corydoras/Corydoras_728839453.jpg,cc-by-nc,"(c) Nawapan Yongamnuay, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/397381619
+corydoras,Corydoras,corydoras/Corydoras_611793966.jpg,cc-by-nc,"(c) karinlee83, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/336641524
+corydoras,Corydoras,corydoras/Corydoras_618130920.jpg,cc-by,"(c) Celso Henrique Varela Rios, some rights reserved (CC BY)",https://www.inaturalist.org/observations/339756982
+corydoras,Corydoras,corydoras/Corydoras_618127829.jpg,cc-by,"(c) Celso Henrique Varela Rios, some rights reserved (CC BY)",https://www.inaturalist.org/observations/339755446
+corydoras,Corydoras,corydoras/Corydoras_617928032.jpg,cc-by-nc,"(c) heartbreakkid, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/339656273
+corydoras,Corydoras,corydoras/Corydoras_466709038.jpg,cc-by-nc,"(c) levei13, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/259936434
+corydoras,Corydoras,corydoras/Corydoras_735989665.jpg,cc-by-nc,"(c) vinhson, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/401017092
+corydoras,Corydoras,corydoras/Corydoras_427135490.jpg,cc-by-nc,"(c) animaluki, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/239796966
+corydoras,Corydoras,corydoras/Corydoras_401554844.jpg,cc-by-nc,"(c) pampelun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/226418798
+corydoras,Corydoras,corydoras/Corydoras_457075097.jpg,cc-by-nc,"(c) Cristian Encarnacion, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/255096173
+corydoras,Corydoras,corydoras/Corydoras_756382012.jpg,cc-by-nc,"(c) Avrey Maulucci, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/411185312
+corydoras,Corydoras,corydoras/Corydoras_325644524.jpg,cc-by-nc,"(c) Evan Hessels, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/186355533
+corydoras,Corydoras,corydoras/Corydoras_549438955.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/304770738
+corydoras,Corydoras,corydoras/Corydoras_32248509.jpg,cc-by-nc,"(c) Carlos Alexander Galindo Zhidkova, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/20898557
+corydoras,Corydoras,corydoras/Corydoras_151350257.jpg,cc-by-nc,"(c) mauraphobia, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/91493170
+corydoras,Corydoras,corydoras/Corydoras_609971628.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/335735091
+corydoras,Corydoras,corydoras/Corydoras_551142836.jpg,cc-by-nc,"(c) elanorreyes, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/305661692
+corydoras,Corydoras,corydoras/Corydoras_457691780.jpg,cc-by-nc,"(c) M. Afrizal Rizky, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/255397475
+corydoras,Corydoras,corydoras/Corydoras_451674403.jpg,cc-by-nc,"(c) pampelun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/252326864
+corydoras,Corydoras,corydoras/Corydoras_355264777.jpg,cc-by-nc,"(c) animaluki, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/201267879
+corydoras,Corydoras,corydoras/Corydoras_159903314.jpg,cc-by,"(c) Carlos Otávio Gussoni, some rights reserved (CC BY)",https://www.inaturalist.org/observations/96265837
+corydoras,Corydoras,corydoras/Corydoras_621776637.jpg,cc-by-nc,"(c) EmhartVuletich, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/341565645
+corydoras,Corydoras,corydoras/Corydoras_696067089.jpg,cc-by-nc,"(c) V And Nature, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/380469912
+corydoras,Corydoras,corydoras/Corydoras_597692978.jpg,cc-by-nc,"(c) Ronja, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/329699764
+corydoras,Corydoras,corydoras/Corydoras_703633418.jpg,cc-by-nc,"(c) Darian Ramlochan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/384392117
+corydoras,Corydoras,corydoras/Corydoras_135326267.jpg,cc-by-nc,"(c) Cindy, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/82453317
+corydoras,Corydoras,corydoras/Corydoras_454677596.jpg,cc-by-nc,"(c) Arnaud Aury, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/253897561
+corydoras,Corydoras,corydoras/Corydoras_189525819.jpg,cc-by-nc,"(c) dannykirk47, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/112212732
+corydoras,Corydoras,corydoras/Corydoras_334373275.jpg,cc-by-nc,"(c) David Barros Cardona, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/190705008
+corydoras,Corydoras,corydoras/Corydoras_160713329.jpg,cc-by-nc,"(c) neroli, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/96714451
+corydoras,Corydoras,corydoras/Corydoras_342421131.jpg,cc-by-nc,"(c) Pedro Joaquin Soto, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/194753500
+corydoras,Corydoras,corydoras/Corydoras_343760939.jpg,cc-by,"(c) Leonel Roget, some rights reserved (CC BY)",https://www.inaturalist.org/observations/195408776
+corydoras,Corydoras,corydoras/Corydoras_317353555.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/182061731
+corydoras,Corydoras,corydoras/Corydoras_353193609.jpg,cc-by-nc,"(c) inzaenity, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/200212489
+corydoras,Corydoras,corydoras/Corydoras_271955781.jpg,cc-by-nc,"(c) Karol Łanocha, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/157277513
+corydoras,Corydoras,corydoras/Corydoras_110438080.jpg,cc-by-nc,"(c) natureninja12, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/68237537
+corydoras,Corydoras,corydoras/Corydoras_358565214.jpg,cc-by-nc,"(c) Damián Ganime, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/202981021
+corydoras,Corydoras,corydoras/Corydoras_641157936.jpg,cc-by-nc,"(c) cicadasruletheworld500, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/351350049
+corydoras,Corydoras,corydoras/Corydoras_641162623.jpg,cc-by-nc,"(c) cicadasruletheworld500, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/351352276
+corydoras,Corydoras,corydoras/Corydoras_680897389.jpg,cc-by-nc,"(c) eduardo4267, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/372608985
+corydoras,Corydoras,corydoras/Corydoras_729969755.jpg,cc-by-nc,"(c) Austen, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/397960522
+corydoras,Corydoras,corydoras/Corydoras_746783232.jpg,cc-by,"(c) Kaden Slone, some rights reserved (CC BY)",https://www.inaturalist.org/observations/406463864
+corydoras,Corydoras,corydoras/Corydoras_674645042.jpg,cc-by-nc,"(c) stoneathan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/369339986
+corydoras,Corydoras,corydoras/Corydoras_665218360.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/364410339
+corydoras,Corydoras,corydoras/Corydoras_90707556.jpg,cc-by-nc,"(c) Brittany Montoya, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/56897430
+corydoras,Corydoras,corydoras/Corydoras_113298718.jpg,cc-by-nc,"(c) ratman420, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/69774776
+corydoras,Corydoras,corydoras/Corydoras_402599588.jpg,cc-by-nc,"(c) spookyy, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/226974703
+corydoras,Corydoras,corydoras/Corydoras_344322946.jpg,cc-by,"(c) Romi Galeota Lencina, some rights reserved (CC BY)",https://www.inaturalist.org/observations/195685042
+corydoras,Corydoras,corydoras/Corydoras_359270337.jpg,cc-by-nc,"(c) animaluki, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/203350006
+corydoras,Corydoras,corydoras/Corydoras_736549313.jpg,cc-by-nc,"(c) Дарія Концевич, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/401307213
+corydoras,Corydoras,corydoras/Corydoras_159478886.jpg,cc-by-nc,"(c) sundusty, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/96024279
+corydoras,Corydoras,corydoras/Corydoras_497501049.jpg,cc-by-nc,"(c) animaluki, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/277059416
+corydoras,Corydoras,corydoras/Corydoras_153725091.jpg,cc-by-nc-sa,"(c) Nuno Veríssimo P., some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/92814276
+corydoras,Corydoras,corydoras/Corydoras_227157600.jpg,cc-by-nc,"(c) menritu, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/133366226
+corydoras,Corydoras,corydoras/Corydoras_253374105.jpg,cc-by-nc,"(c) Santiago Corredor, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/147268177
+corydoras,Corydoras,corydoras/Corydoras_271778017.jpg,cc-by-nc,"(c) Narendra Bhagwat, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/157165458
+corydoras,Corydoras,corydoras/Corydoras_147125242.jpg,cc-by-nc,"(c) scolopendrac, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/89116495
+corydoras,Corydoras,corydoras/Corydoras_444740759.jpg,cc-by,"(c) Jeli, some rights reserved (CC BY)",https://www.inaturalist.org/observations/248854100
+corydoras,Corydoras,corydoras/Corydoras_360535099.jpg,cc-by-nc,"(c) EmhartVuletich, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/204012118
+corydoras,Corydoras,corydoras/Corydoras_454765382.jpg,cc-by,"(c) Douglas Lopes, some rights reserved (CC BY)",https://www.inaturalist.org/observations/253944574
+corydoras,Corydoras,corydoras/Corydoras_453686028.jpg,cc-by-nc,"(c) maritza-reyna, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/253384891
+corydoras,Corydoras,corydoras/Corydoras_350722596.jpg,cc-by-nc,"(c) inzaenity, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/198932783
+corydoras,Corydoras,corydoras/Corydoras_467983819.jpg,cc-by-nc,"(c) marcoms, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/260576643
+corydoras,Corydoras,corydoras/Corydoras_345080622.jpg,cc-by-nc,"(c) Shane S, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/196058980
+corydoras,Corydoras,corydoras/Corydoras_220640104.jpg,cc-by-nc,"(c) H L Ooi, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/129802368
+corydoras,Corydoras,corydoras/Corydoras_249056580.jpg,cc-by-nc,"(c) wildlife2007, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/145032849
+corydoras,Corydoras,corydoras/Corydoras_501947141.jpg,cc-by-nc,"(c) rosemary, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/279522342
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_358133948.jpg,cc-by-nc,"(c) sharkdevotee, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/202756590
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_560828765.jpg,cc-by-nc,"(c) Jiayuan Lin, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/310721376
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_608659818.jpg,cc-by-nc,"(c) cassfish, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/335084017
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_720019887.jpg,cc-by-nc,"(c) donnymidas, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/392860996
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_532067374.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/295548275
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_25319784.jpg,cc-by-nc,"(c) Ashley Aucoin, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/16775972
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_100111727.jpg,cc-by-nc,"(c) Martin Kennewell, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/62479387
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_741098045.jpg,cc-by-nc,"(c) Avie's Nature Pics, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/403621796
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_135267866.jpg,cc-by-nc-sa,"(c) Aiman Azmi, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/82418770
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_647078904.jpg,cc-by-nc,"(c) keegan00, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/354733399
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_97517397.jpg,cc-by-nc,"(c) zophia, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/60965850
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_8985641.jpg,cc-by-nc,"(c) Steven Kurniawidjaja, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/7010395
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_725562505.jpg,cc-by-nc,"(c) Zacco, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/395692481
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_454289554.jpg,cc-by-nc,"(c) asbs, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/253688587
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_617614309.jpg,cc-by-nc,"(c) Melissa, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/339501150
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_736523522.jpg,cc-by-nc,"(c) Caleb Gardner, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/401293334
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_710004436.jpg,cc-by-nc,"(c) zebelinda, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/387718837
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_25289599.jpg,cc-by-nc,"(c) erin465, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/16757046
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_665305229.jpg,cc-by-nc,"(c) Luca Carlin, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/364441966
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_140079211.jpg,cc-by-nc,"(c) mothers, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/85163580
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_619266902.jpg,cc-by-nc,"(c) Jiayuan Lin, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/340310284
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_459595676.jpg,cc-by-nc,"(c) arthurlk11, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/256347092
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_270030726.jpg,cc-by-nc,"(c) grass_0, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/156178417
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_52505422.jpg,cc-by-nc,"(c) jayyzz0494, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/33429883
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_187721800.jpg,cc-by-nc,"(c) nicolobellon, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/111216842
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_315462057.jpg,cc-by-nc,"(c) jacro_2023_apes, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/181038712
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_320394368.jpg,cc-by-nc,"(c) Axl P., some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/183629803
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_431028560.jpg,cc-by-nc,"(c) Ernesto “Estuary”, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/241816293
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_207024861.jpg,cc-by-nc-sa,"(c) Aiman Azmi, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/122283721
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_9800028.jpg,cc-by-nc,"(c) marcelfinlay, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/7517531
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_17146037.jpg,cc-by-nc,"(c) mancat, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/11970659
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_172440299.jpg,cc-by-nc,"(c) Fadzrun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/103077836
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_255507308.jpg,cc-by-nc,"(c) kiyi, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/148379518
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_613382153.jpg,cc-by-nc,"(c) Lumin Ong, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/337418423
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_551073649.jpg,cc-by-nc,"(c) James R. Miller, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/305628264
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_691493789.jpg,cc-by-nc,"(c) Marissa Brooks, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/378105115
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_752684804.jpg,cc-by-nc,"(c) justin gann, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/409370029
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_446216093.jpg,cc-by-nc,"(c) Fadzrun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/249601218
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_475656088.jpg,cc-by-nc,"(c) bigredbird117, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/264864141
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_319701701.jpg,cc-by,"(c) Igor Balashov, some rights reserved (CC BY)",https://www.inaturalist.org/observations/183286998
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_641161164.jpg,cc-by-nc,"(c) cicadasruletheworld500, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/351351491
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_712549939.jpg,cc-by-nc,"(c) SR Min, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/389028836
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_366926934.jpg,cc-by-nc,"(c) sarapoduskova, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/207440204
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_185202873.jpg,cc-by-nc,"(c) nicolobellon, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/109841936
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_459848722.jpg,cc-by-nc,"(c) arthurlk11, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/256470882
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_398222621.jpg,cc-by,"(c) Kaden Slone, some rights reserved (CC BY)",https://www.inaturalist.org/observations/224669223
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_588907769.jpg,cc-by-nc,"(c) Khemthong Tonsakulrungruang, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/325279962
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_106506258.jpg,cc-by-nc,"(c) angelise_garcia, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/66111777
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_228985821.jpg,cc-by-nc,"(c) kabilan3828, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/134349594
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_78149554.jpg,cc-by-nc,"(c) zeppelinmage, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/49232489
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_251680901.jpg,cc-by,"(c) Zakqary Roy, some rights reserved (CC BY)",https://www.inaturalist.org/observations/146396004
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_317561929.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/182167284
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_682953293.jpg,cc-by-nc,"(c) parkerfilyer, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/373691082
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_486530990.jpg,cc-by,"(c) Matthew Inabinett, some rights reserved (CC BY)",https://www.inaturalist.org/observations/270547258
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_210637882.jpg,cc-by-nc,"(c) pampelun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/124282765
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_320394367.jpg,cc-by-nc,"(c) Axl P., some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/183629805
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_754144856.jpg,cc-by-nc,"(c) sirwisc, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/410087207
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_545967084.jpg,cc-by,"(c) olmagon, some rights reserved (CC BY)",https://www.inaturalist.org/observations/302932572
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_654924651.jpg,cc-by-nc,"(c) emzzy:), some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/358982467
+other_fish,Trigonostigma heteromorpha,other_fish/Trigonostigma_heteromorpha_548383190.jpg,cc-by-nc,"(c) Carson Yang, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/304208077
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_281600448.jpg,cc-by-nc,"(c) Akmal Idham, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/162840750
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_435333290.jpg,cc-by-nc,"(c) tuyetnguyen7, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/244078614
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_124062185.jpg,cc-by-nc,"(c) hannahpineapple, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/75815701
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_354352084.jpg,cc-by-nc,"(c) animaluki, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/200805256
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_30385377.jpg,cc-by-nc-sa,"(c) Sophie, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/19722122
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_273125896.jpg,cc-by-nc,"(c) maxbarrientos03, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/158004808
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_654363381.jpg,cc-by-nc,"(c) valeriarosado, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/358690388
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_106506318.jpg,cc-by-nc,"(c) angelise_garcia, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/66111830
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_266918867.jpg,cc-by-nc,"(c) julio_bello, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/154475962
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_450776558.jpg,cc-by-nc,"(c) pampelun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/251878242
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_588174480.jpg,cc-by-nc,"(c) MGR, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/324908728
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_611668860.jpg,cc-by-nc,"(c) transbusgirl, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/336581140
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_486874581.jpg,cc-by,"(c) Douglas Lopes, some rights reserved (CC BY)",https://www.inaturalist.org/observations/270709716
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_504514365.jpg,cc-by,"(c) olmagon, some rights reserved (CC BY)",https://www.inaturalist.org/observations/280882993
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_564531284.jpg,cc-by-nc,"(c) aquarist-watch, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/312656574
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_508776513.jpg,cc-by-nc,"(c) giannaisthebestatscience111, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/283160364
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_44193704.jpg,cc-by-nc,"(c) Paju, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/28352990
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_130648832.jpg,cc-by-nc-sa,"(c) Aiman Azmi, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/79749388
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_207024809.jpg,cc-by-nc-sa,"(c) Aiman Azmi, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/122283680
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_731094504.jpg,cc-by-nc,"(c) justin gann, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/398537717
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_396776007.jpg,cc-by-nc,"(c) Willknit, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/223904231
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_291161615.jpg,cc-by-sa,"(c) Ong Jyh Seng, some rights reserved (CC BY-SA)",https://www.inaturalist.org/observations/168032754
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_276231772.jpg,cc-by-nc,"(c) matteosm, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/159864453
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_346075476.jpg,cc-by-nc,"(c) Shane S, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/196591826
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_733844294.jpg,cc-by-nc,"(c) Xane Brown, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/399950113
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_552749112.jpg,cc-by,"(c) olmagon, some rights reserved (CC BY)",https://www.inaturalist.org/observations/306505664
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_317658325.jpg,cc-by-nc,"(c) Karol Łanocha, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/182214852
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_428741299.jpg,cc-by-nc,"(c) Merlin, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/240639844
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_166010220.jpg,cc-by-nc,"(c) dylanroeper, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/99568839
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_167821022.jpg,cc-by-nc,"(c) Deanna Salas, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/100540462
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_153641095.jpg,cc-by-nc-sa,"(c) Nuno Veríssimo P., some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/92761853
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_524738105.jpg,cc-by-nc,"(c) transbusgirl, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/291641597
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_617425053.jpg,cc-by,"(c) Gabriel, some rights reserved (CC BY)",https://www.inaturalist.org/observations/339406561
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_732897531.jpg,cc-by-nc,"(c) justin gann, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/399462059
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_198653916.jpg,cc-by-nc,"(c) wildlife2007, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/117618190
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_507372404.jpg,cc-by-nc,"(c) jitalatoogen, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/282403387
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_556331464.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/308366483
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_31866544.jpg,cc-by-nc,"(c) ongeezhen, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/20662766
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_457694063.jpg,cc-by-nc,"(c) M. Afrizal Rizky, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/255398603
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_163122753.jpg,cc-by-nc,"(c) soulflower_ecological, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/98023461
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_589474150.jpg,cc-by-nc,"(c) obbycar, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/325563840
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_508342344.jpg,cc-by-nc,"(c) Jc22509, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/282927775
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_563514678.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/312130703
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_162916112.jpg,cc-by-nc,"(c) lucianogeosjc, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/97912276
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_468494654.jpg,cc-by-nc,"(c) Andy Timson, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/260838738
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_636963368.jpg,cc-by-nc,"(c) Niran Anurakpongsathorn, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/349192577
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_620801499.jpg,cc-by-nc,"(c) cicadasruletheworld500, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/341064677
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_451278522.jpg,cc-by-nc,"(c) linglingwang29, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/252128585
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_647073201.jpg,cc-by-nc,"(c) keegan00, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/354729844
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_490904253.jpg,cc-by-nc,"(c) Ariel Hernandez, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/272861246
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_72665684.jpg,cc-by-nc,"(c) jeepgirl91, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/45817684
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_203359782.jpg,cc-by-nc,"(c) Ashley (a.k.a Creacher), some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/120109553
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_31804615.jpg,cc-by-nc,"(c) ngvernjuin, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/20609878
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_31850031.jpg,cc-by-nc,"(c) Tan Yi Hern, Tan Chin Qian, Tan Li TA, Tan Hou Aun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/20648949
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_576914595.jpg,cc-by-nc,"(c) Samuel Haber, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/319167580
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_55796657.jpg,cc-by-nc,"(c) dopey_duck_, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/35387604
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_712171028.jpg,cc-by-nc,"(c) SR Min, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/388823641
+other_fish,Hyphessobrycon herbertaxelrodi,other_fish/Hyphessobrycon_herbertaxelrodi_474667845.jpg,cc-by-nc,"(c) Oskar King, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/264165108
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_262237119.jpg,cc-by-nc,"(c) Шилов Денис Сергеевич, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/151940114
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_174540545.jpg,cc-by-nc,"(c) Aleksandr_Levon, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/104178975
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_28234788.jpg,cc-by-nc,"(c) Corey Lange, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/18465800
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_210906195.jpg,cc-by-nc,"(c) johnwilliams, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/124432387
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_574777134.jpg,cc-by,"(c) James-LaFontaine, some rights reserved (CC BY)",https://www.inaturalist.org/observations/318050706
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_565975323.jpg,cc-by-nc,"(c) syunie, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/313411926
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_544372298.jpg,cc-by-nc,"(c) Артур Крылов, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/302069319
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_593572368.jpg,cc-by-nc,"(c) Артур Крылов, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/327620804
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_447498416.jpg,cc-by-nc,"(c) Yara, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/250240566
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_581120531.jpg,cc-by-nc,"(c) muhammadiansolehboy, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/321333528
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_661823445.jpg,cc-by-nc,"(c) João Pedro Lopes Mendes, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/362602225
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_183807552.jpg,cc-by-nc,"(c) alainayoung1302, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/109096631
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_330429036.jpg,cc-by,"(c) Diego Gómez Hoyos, some rights reserved (CC BY)",https://www.inaturalist.org/observations/188740640
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_404654353.jpg,cc-by-nc,"(c) nangaritzawildlife, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/228058544
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_263972210.jpg,cc-by-nc,"(c) inzaenity, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/152881774
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_719388290.jpg,cc-by-nc,"(c) lefua, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/392537663
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_482293991.jpg,cc-by-nc,"(c) 基督教香港信義會信愛學校_b, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/268321051
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_202703925.jpg,cc-by-nc,"(c) Cole Tiemann, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/119881376
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_745788974.jpg,cc-by-nc,"(c) Curtis Mahon, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/405966794
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_29860356.jpg,cc-by-nc,"(c) rasell, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/19413159
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_27484742.jpg,cc-by,"(c) Ken-ichi Ueda, some rights reserved (CC BY)",https://www.inaturalist.org/observations/17981662
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_197348333.jpg,cc-by-nc,"(c) IHUNTA, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/116890607
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_102952723.jpg,cc-by-nc,"(c) Alan Kwok (King Lun), Ada Tai (Ah Heung) / 阿達蘭 AdAlan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/64076184
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_416532824.jpg,cc-by-nc,"(c) mihailovujic, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/234314577
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_634774007.jpg,cc-by-nc,"(c) kary, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/348085194
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_423117322.jpg,cc-by-nc,"(c) Zach Fratello, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/237725486
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_83382033.jpg,cc-by-nc,"(c) amzblr, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/52451133
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_34220790.jpg,cc-by,"(c) Lennart Hudel, some rights reserved (CC BY)",https://www.inaturalist.org/observations/22106571
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_365881933.jpg,cc-by-nc,"(c) A. Restu Dwikelana, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/206883919
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_443617635.jpg,cc-by-nc,"(c) Amy Deacon, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/248295567
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_225531783.jpg,cc-by-nc,"(c) josuerosario, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/132442928
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_695480154.jpg,cc-by-nc,"(c) uraveragefisherman, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/380164400
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_235547938.jpg,cc-by,"(c) Stephanie Tran, some rights reserved (CC BY)",https://www.inaturalist.org/observations/137874484
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_373730073.jpg,cc-by-nc,"(c) fachrynurmallojr, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/211380259
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_591464290.jpg,cc-by-nc,"(c) denikej211, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/326561181
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_534123363.jpg,cc-by-nc,"(c) Dilla Pratiwi, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/296623653
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_66966581.jpg,cc-by-nc,"(c) ar-puente-rolon, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/42184882
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_179051374.jpg,cc-by-nc,"(c) Alexander, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/106571617
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_31986184.jpg,cc-by-nc,"(c) rbassham, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/20744728
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_681627996.jpg,cc-by-nc,"(c) Jack Chun-Ting Liu, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/372999915
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_606530954.jpg,cc-by-nc,"(c) Anthony Ye, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/334042903
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_546101884.jpg,cc-by-nc,"(c) Alfredo Machuca Ilwikatl, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/303001553
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_608659434.jpg,cc-by-nc,"(c) cassfish, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/335083319
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_519977853.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/289115764
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_26928180.jpg,cc-by-nc,"(c) James Bailey, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/17671192
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_628633809.jpg,cc-by-nc,"(c) Sam, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/344982289
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_255746391.jpg,cc-by-nc,"(c) greg n, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/148503128
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_30532211.jpg,cc-by-nc,"(c) Alvin Diamond, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/19808661
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_104728394.jpg,cc-by-nc,"(c) Alan Kwok (King Lun), Ada Tai (Ah Heung) / 阿達蘭 AdAlan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/65082811
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_157658882.jpg,cc-by-nc,"(c) marcourielvw, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/95000429
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_589307123.jpg,cc-by-nc,"(c) Артур Крылов, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/325478171
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_667601977.jpg,cc-by-nc,"(c) A, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/365644329
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_109924784.jpg,cc-by-nc,"(c) H.T.Cheng, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/67955055
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_104728997.jpg,cc-by-nc,"(c) Alan Kwok (King Lun), Ada Tai (Ah Heung) / 阿達蘭 AdAlan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/65083164
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_621263975.jpg,cc-by-nc,"(c) lohany_1300, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/341290318
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_450377636.jpg,cc-by-nc,"(c) Alex Karasoulos, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/251683156
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_83908088.jpg,cc-by-nc,"(c) robotpie, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/52770902
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_457915814.jpg,cc-by,"(c) Donald Davesne, some rights reserved (CC BY)",https://www.inaturalist.org/observations/255520046
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_506113562.jpg,cc-by-nc,"(c) indoplants, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/281727419
+other_fish,Poecilia reticulata,other_fish/Poecilia_reticulata_346837566.jpg,cc-by-nc,"(c) Tom JAMONNEAU, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/196990900
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_29357783.jpg,cc-by-nc,"(c) tjttanker, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/19125600
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_573985235.jpg,cc-by-nc,"(c) Samuel Haber, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/317635857
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_636587574.jpg,cc-by-nc,"(c) eugenezakharov, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/349002846
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_132640556.jpg,cc-by-nc,"(c) Narendra Bhagwat, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/80902720
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_242946849.jpg,cc-by-nc-sa,"(c) Aiman Azmi, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/141768462
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_366922852.jpg,cc-by-nc,"(c) sarapoduskova, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/207438953
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_218298314.jpg,cc-by-nc,"(c) epic2112, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/128513707
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_183692091.jpg,cc-by-nc,"(c) David Barros Cardona, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/109034136
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_323633222.jpg,cc-by,"(c) Igor Balashov, some rights reserved (CC BY)",https://www.inaturalist.org/observations/185331064
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_501906243.jpg,cc-by-nc,"(c) rosemary, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/279500207
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_3035998.jpg,cc-by-nc,"(c) Andy Jones, some rights reserved (CC BY-NC)",http://www.inaturalist.org/observations/2697218
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_457693142.jpg,cc-by-nc,"(c) M. Afrizal Rizky, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/255398260
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_218762608.jpg,cc-by-nc,"(c) David Barros Cardona, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/128774267
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_352932098.jpg,cc-by-nc,"(c) animaluki, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/200076576
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_598974394.jpg,cc-by-nc,"(c) さかなさかな, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/330330200
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_387446219.jpg,cc-by-nc,"(c) noahrwams, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/218925835
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_322191104.jpg,cc-by-nc,"(c) kzet69, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/184566944
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_750174726.jpg,cc-by-nc,"(c) Nikodem “KuroKira” Sarnicki, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/408140087
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_181954900.jpg,cc-by-nc,"(c) Dominic Evangelista, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/108108527
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_249054400.jpg,cc-by-nc,"(c) wildlife2007, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/145032821
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_608658723.jpg,cc-by-nc,"(c) cassfish, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/335082891
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_257274952.jpg,cc-by-nc,"(c) David Barros Cardona, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/149315805
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_370556169.jpg,cc-by-nc,"(c) isf3116008, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/209391140
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_405424173.jpg,cc-by-nc,"(c) giraffeman, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/228466915
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_473228776.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/263423090
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_599577507.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/330629832
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_557855046.jpg,cc-by-nc,"(c) piotrkz, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/309177902
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_324292720.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/185665754
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_473279516.jpg,cc-by-nc,"(c) harvey_he, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/263447269
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_457572415.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/255341762
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_599577476.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/330629823
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_280683718.jpg,cc-by-nc,"(c) samanthammock1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/162334293
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_370559254.jpg,cc-by-nc,"(c) isf_bowen, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/209392905
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_107927767.jpg,cc-by-nc,"(c) gabbyzrabby, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/66885481
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_413167274.jpg,cc-by-nc,"(c) saraalien1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/232555227
+other_fish,Nematobrycon palmeri,other_fish/Nematobrycon_palmeri_367231094.jpg,cc-by-nc,"(c) chosenone23, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/207602392
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_437214170.jpg,cc-by-nc-sa,"(c) Erdi, some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/245049891
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_514210959.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/286056524
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_808252.jpg,cc-by-nc,"(c) Alfonso Medellin, some rights reserved (CC BY-NC)",http://conabio.inaturalist.org/observations/641357
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_295868111.jpg,cc-by-nc,"(c) mendezluke, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/170574439
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_43298624.jpg,cc-by-nc,"(c) sanar954, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/27803464
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_333288457.jpg,cc-by-nc,"(c) ngchihang, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/190160052
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_665717178.jpg,cc-by-nc,"(c) Manuel Baret, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/364658000
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_102181216.jpg,cc-by-nc,"(c) pamplemousse_expresse, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/63645643
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_256612246.jpg,cc-by-nc,"(c) pampelun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/148960459
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_717461297.jpg,cc-by-nc,"(c) roxyroad, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/391545490
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_732241661.jpg,cc-by-nc,"(c) Redirigible, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/399125465
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_192103817.jpg,cc-by-nc,"(c) Indika Thushara, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/113714614
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_657161850.jpg,cc0,no rights reserved,https://www.inaturalist.org/observations/360148464
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_578052250.jpg,cc-by-nc,"(c) frandaman, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/319759039
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_745897142.jpg,cc-by-nc,"(c) abhishekkarale25, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/406023893
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_733347688.jpg,cc-by-nc,"(c) zack vroombout, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/399698414
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_647959448.jpg,cc-by-nc,"(c) zuzinka18, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/355261596
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_614446487.jpg,cc-by-nc,"(c) 博物致知, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/337939238
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_494837212.jpg,cc-by-nc,"(c) isf3018038, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/275366717
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_757111703.jpg,cc-by-nc,"(c) tbruffin, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/411544786
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_27257883.jpg,cc-by-nc,"(c) ace_arrow, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/17855258
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_153481574.jpg,cc-by-nc-sa,"(c) Nuno Veríssimo P., some rights reserved (CC BY-NC-SA)",https://www.inaturalist.org/observations/92675263
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_143526130.jpg,cc-by-nc,"(c) scasillas299, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/87070467
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_715040024.jpg,cc-by-nc,"(c) Akane Shinasugawa, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/390305203
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_59537963.jpg,cc-by-nc,"(c) Ty Smith, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/37544031
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_323396070.jpg,cc-by-nc,"(c) imeenicole, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/185194407
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_49813323.jpg,cc-by-nc,"(c) fazzmando, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/31802884
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_647084383.jpg,cc-by-nc,"(c) keegan00, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/354736665
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_670656036.jpg,cc-by-nc,"(c) miette010, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/367251315
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_596694270.jpg,cc-by-nc,"(c) kenziehartford, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/329204785
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_712179156.jpg,cc-by-nc,"(c) SR Min, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/388828044
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_692923534.jpg,cc-by-nc,"(c) Cayden Moore, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/378848032
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_736144011.jpg,cc-by-nc,"(c) splteen8, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/401095637
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_134082830.jpg,cc-by-nc,"(c) Narendra Bhagwat, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/81738183
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_119838256.jpg,cc-by-nc,"(c) arongorf, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/73406793
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_670006210.jpg,cc-by-nc,"(c) Andrew Wurth, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/366911639
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_576726832.jpg,cc-by-nc,"(c) b1rb, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/319068139
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_716636624.jpg,cc-by-nc,"(c) Chadi, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/391123211
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_299245894.jpg,cc-by,"(c) Kaden Slone, some rights reserved (CC BY)",https://www.inaturalist.org/observations/172382999
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_494705317.jpg,cc-by-nc,"(c) kate-chak, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/275285743
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_494837220.jpg,cc-by-nc,"(c) isf3018038, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/275366720
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_399724631.jpg,cc-by-nc,"(c) garnetclubs5, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/225452482
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_495053863.jpg,cc-by-nc,"(c) quenna_lun, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/275425269
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_665704572.jpg,cc-by-nc,"(c) Pablo Santamaria Cirac, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/364650946
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_373635774.jpg,cc-by-nc,"(c) isf3015076, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/211322634
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_683050438.jpg,cc-by-nc,"(c) Jasper Dowell, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/373721129
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_351288812.jpg,cc-by-nc,"(c) oviraptorfan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/199217356
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_578458689.jpg,cc-by-nc,"(c) sanzamoyski, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/319971550
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_264120138.jpg,cc-by-nc,"(c) naayee01, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/152960461
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_79592843.jpg,cc-by-nc,"(c) badwolf249, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/50123992
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_115433391.jpg,cc-by-nc,"(c) emresunar, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/70950310
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_684843765.jpg,cc-by-nc,"(c) natalie ryan, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/374668889
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_743076380.jpg,cc-by-nc,"(c) eldinomicroraptor, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/404616319
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_286878235.jpg,cc-by-nc,"(c) generalrandom, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/165708423
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_562332619.jpg,cc-by-nc,"(c) Nathen Andres Prado, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/311504289
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_754378637.jpg,cc-by-nc,"(c) Liam, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/410203098
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_215279622.jpg,cc-by-nc,"(c) lenaszustak, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/126851367
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_589306964.jpg,cc-by-nc,"(c) valiases, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/325479482
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_171337361.jpg,cc-by-nc,"(c) juanes_cardona, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/102489691
+other_fish,Paracheirodon innesi,other_fish/Paracheirodon_innesi_232598213.jpg,cc-by-nc,"(c) sohare1, some rights reserved (CC BY-NC)",https://www.inaturalist.org/observations/136300680
